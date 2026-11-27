@@ -61,6 +61,9 @@ def construir_unidad(ruta, disponibles):
     cuerpo = re.sub(r'<h3 id="solucionario">Solucionario</h3>(.*?)(?=<h2|\Z)',
                     r'<details class="solucionario" id="solucionario"><summary>Ver el solucionario</summary>\1</details>\n',
                     cuerpo, flags=re.S)
+    # casillas de las listas de control
+    cuerpo = re.sub(r'<li>\[ \] (.*?)</li>',
+                    r'<li class="tarea"><label><input type="checkbox"> <span>\1</span></label></li>', cuerpo, flags=re.S)
     # cada sección h2 en su <section>
     partes = re.split(r'(?=<h2 )', cuerpo)
     cuerpo = "".join(f"<section>{p}</section>" if p.startswith("<h2") else p for p in partes)
@@ -71,7 +74,7 @@ def construir_unidad(ruta, disponibles):
         indice += f'<li><a href="#{t["id"]}">{t["name"]}</a>' + (f"<ol>{hijos}</ol>" if hijos else "") + "</li>"
 
     ant = f'<a class="ant" href="unidad-{n-1:02d}.html">← Unidad {n-1}</a>' if (n - 1) in disponibles else "<span></span>"
-    sig = f'<a class="sig" href="unidad-{n+1:02d}.html">Unidad {n+1} →</a>' if (n + 1) in disponibles else '<span class="pronto">La unidad siguiente está en preparación</span>'
+    sig = f'<a class="sig" href="unidad-{n+1:02d}.html">Unidad {n+1} →</a>' if (n + 1) in disponibles else ('<span></span>' if n == PROGRAMA[-1][0] else '<span class="pronto">La unidad siguiente está en preparación</span>')
     contenido = f"""<div class="progreso"><span id="barra"></span></div>
 <header class="barra-sup">
   <a class="marca" href="index.html">Lenguaje</a>

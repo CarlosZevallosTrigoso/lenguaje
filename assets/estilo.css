@@ -68,6 +68,10 @@ article strong{font-weight:600}
 article ul,article ol{margin:0 0 1.2rem;padding-left:1.35rem}
 article li{margin-bottom:.5rem}
 article li::marker{color:var(--suave);font-family:var(--sans);font-size:.85em}
+article li.tarea{list-style:none;margin-left:-1.35rem;margin-bottom:.35rem}
+.tarea label{display:flex;gap:.7rem;align-items:baseline;cursor:pointer}
+.tarea input{accent-color:var(--acento);width:1rem;height:1rem;flex:none;transform:translateY(.12rem)}
+.tarea input:checked+span{color:var(--suave);text-decoration:line-through}
 .tabla{overflow-x:auto;margin:1.4rem 0 1.8rem}
 table{border-collapse:collapse;width:100%;font-size:.98rem;line-height:1.45}
 th{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);text-align:left;padding:.5rem .9rem .5rem 0;border-bottom:1px solid var(--tinta);white-space:nowrap}

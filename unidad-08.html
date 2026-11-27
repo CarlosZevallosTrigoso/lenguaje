@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión · Unidad 8 · Lenguaje</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body class="unidad">
+<div class="progreso"><span id="barra"></span></div>
+<header class="barra-sup">
+  <a class="marca" href="index.html">Lenguaje</a>
+  <span class="donde">Unidad 8 · Revisión</span>
+  <button id="abrir-indice" aria-controls="indice" aria-expanded="false">Índice</button>
+</header>
+<div class="marco">
+  <nav id="indice" aria-label="Índice de la unidad"><p class="rotulo">En esta unidad</p><ol><li><a href="#1-qué-es-revisar">1. Qué es revisar</a><ol><li><a href="#escribir-no-es-una-línea-recta">Escribir no es una línea recta</a></li><li><a href="#tres-operaciones-distintas">Tres operaciones distintas</a></li><li><a href="#la-diferencia-entre-quien-escribe-y-quien-lee">La diferencia entre quien escribe y quien lee</a></li></ol></li><li><a href="#2-tomar-distancia">2. Tomar distancia</a><ol><li><a href="#tiempo">Tiempo</a></li><li><a href="#cambio-de-formato">Cambio de formato</a></li><li><a href="#lectura-en-voz-alta">Lectura en voz alta</a></li><li><a href="#un-lector-ajeno">Un lector ajeno</a></li><li><a href="#el-esquema-inverso">El esquema inverso</a></li></ol></li><li><a href="#3-el-orden-de-lo-grande-a-lo-pequeño">3. El orden: de lo grande a lo pequeño</a><ol><li><a href="#las-ocho-capas">Las ocho capas</a></li><li><a href="#una-capa-por-lectura">Una capa por lectura</a></li><li><a href="#cuándo-se-puede-saltar-el-orden">Cuándo se puede saltar el orden</a></li></ol></li><li><a href="#4-capas-1-y-2-argumento-y-estructura">4. Capas 1 y 2: argumento y estructura</a><ol><li><a href="#capa-1-el-argumento">Capa 1: el argumento</a></li><li><a href="#capa-2-la-estructura">Capa 2: la estructura</a></li><li><a href="#lo-que-duele">Lo que duele</a></li></ol></li><li><a href="#5-capas-3-a-5-párrafos-voces-y-enlaces">5. Capas 3 a 5: párrafos, voces y enlaces</a><ol><li><a href="#capa-3-los-párrafos">Capa 3: los párrafos</a></li><li><a href="#capa-4-las-voces">Capa 4: las voces</a></li><li><a href="#capa-5-los-enlaces">Capa 5: los enlaces</a></li></ol></li><li><a href="#6-capas-6-y-7-oraciones-y-estilo">6. Capas 6 y 7: oraciones y estilo</a><ol><li><a href="#capa-6-las-oraciones">Capa 6: las oraciones</a></li><li><a href="#capa-7-el-estilo">Capa 7: el estilo</a></li><li><a href="#la-lista-personal">La lista personal</a></li></ol></li><li><a href="#7-capa-8-corrección-y-aparato">7. Capa 8: corrección y aparato</a><ol><li><a href="#puntuación">Puntuación</a></li><li><a href="#ortografía-y-gramática">Ortografía y gramática</a></li><li><a href="#citas-y-referencias">Citas y referencias</a></li><li><a href="#elementos-no-textuales">Elementos no textuales</a></li><li><a href="#lo-que-rodea-al-texto">Lo que rodea al texto</a></li></ol></li><li><a href="#8-cortar">8. Cortar</a><ol><li><a href="#el-orden-de-los-cortes">El orden de los cortes</a></li><li><a href="#lo-que-no-se-corta">Lo que no se corta</a></li><li><a href="#cuando-hay-que-alargar">Cuando hay que alargar</a></li></ol></li><li><a href="#9-revisar-con-otros">9. Revisar con otros</a><ol><li><a href="#recibir-comentarios">Recibir comentarios</a></li><li><a href="#responder-a-una-evaluación">Responder a una evaluación</a></li><li><a href="#dar-comentarios">Dar comentarios</a></li><li><a href="#herramientas-automáticas">Herramientas automáticas</a></li></ol></li><li><a href="#10-cuándo-terminar">10. Cuándo terminar</a><ol><li><a href="#señales-de-que-ya-está">Señales de que ya está</a></li><li><a href="#señales-de-que-todavía-no">Señales de que todavía no</a></li><li><a href="#el-perfeccionismo">El perfeccionismo</a></li></ol></li><li><a href="#11-lista-de-control">11. Lista de control</a><ol><li><a href="#argumento">Argumento</a></li><li><a href="#estructura">Estructura</a></li><li><a href="#párrafos">Párrafos</a></li><li><a href="#voces">Voces</a></li><li><a href="#enlaces">Enlaces</a></li><li><a href="#oraciones">Oraciones</a></li><li><a href="#estilo">Estilo</a></li><li><a href="#corrección-y-aparato">Corrección y aparato</a></li></ol></li><li><a href="#12-ejercicio-final">12. Ejercicio final</a><ol><li><a href="#el-borrador">El borrador</a></li><li><a href="#las-tareas">Las tareas</a></li></ol></li><li><a href="#obras-de-referencia">Obras de referencia</a></li></ol></nav>
+  <main>
+    <header class="portada-unidad">
+      <p class="rotulo">Unidad 8</p>
+      <h1>Revisión</h1>
+      <p class="sub">Reescribir por capas</p>
+      <p class="resumen">Revisar no es corregir erratas, sino volver a ver el texto como lo verá su lector. Esta unidad reúne los métodos de las siete anteriores en un procedimiento por capas, del argumento a la ortografía, y añade lo que hace falta para aplicarlo (tomar distancia, cortar, trabajar con comentarios ajenos y saber cuándo terminar).</p>
+    </header>
+    <article><section><h2 id="1-qué-es-revisar">1. Qué es revisar</h2>
+<p>Revisar es releer un texto propio con la pregunta de si hace lo que tenía que hacer, y cambiarlo hasta que lo haga. No es la última fase de la escritura, sino una parte de ella: la mayor parte de lo que hace bueno a un texto ocurre al reescribirlo.</p>
+<h3 id="escribir-no-es-una-línea-recta">Escribir no es una línea recta</h3>
+<p>El modelo más influyente del proceso de escritura, el de Linda Flower y John Hayes (1981), describe tres procesos: planificar, poner en palabras y revisar. Su observación central es que no son etapas sucesivas, sino operaciones que se alternan y se interrumpen unas a otras. Se revisa mientras se redacta, y al revisar se vuelve a planificar.</p>
+<p>De ahí dos consecuencias prácticas.</p>
+<ul>
+<li><strong>La revisión cambia el plan.</strong> Lo escrito suele ser más preciso que lo planeado. Si el texto sostiene otra cosa que el esquema, se corrige el esquema.</li>
+<li><strong>Conviene separar lo que se pueda.</strong> Aunque los procesos se mezclen, intentar hacerlo todo a la vez bloquea. Redactar sin corregir y corregir después es una disciplina útil, aunque nunca se cumpla del todo.</li>
+</ul>
+<h3 id="tres-operaciones-distintas">Tres operaciones distintas</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Operación</th>
+<th>Qué mira</th>
+<th>Qué cambia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revisión</td>
+<td>el argumento, la estructura, los párrafos</td>
+<td>puede eliminar, mover o reescribir secciones enteras</td>
+</tr>
+<tr>
+<td>Edición</td>
+<td>las oraciones, los enlaces, el estilo</td>
+<td>reformula sin cambiar lo que se dice</td>
+</tr>
+<tr>
+<td>Corrección</td>
+<td>la ortografía, la puntuación, el formato</td>
+<td>arregla errores sin tocar la redacción</td>
+</tr>
+</tbody>
+</table></div>
+<p>La confusión habitual es llamar revisión a la corrección. Quien solo corrige erratas en un borrador entrega el mismo texto, sin erratas.</p>
+<h3 id="la-diferencia-entre-quien-escribe-y-quien-lee">La diferencia entre quien escribe y quien lee</h3>
+<p>Un primer borrador está organizado como le fueron llegando las ideas a quien lo escribió: en el orden del descubrimiento, con saltos que el autor no nota porque conoce lo que falta. El lector no estuvo allí. Revisar es convertir un texto escrito para uno mismo en un texto escrito para otro, y para eso hay que conseguir leerlo como alguien que no sabe lo que uno quiso decir.</p>
+</section><section><h2 id="2-tomar-distancia">2. Tomar distancia</h2>
+<p>El principal obstáculo de la revisión es que quien escribió el texto lee lo que quiso poner y no lo que puso. Todas las técnicas de esta sección sirven para lo mismo: volver extraño el texto propio.</p>
+<h3 id="tiempo">Tiempo</h3>
+<p>Es el recurso más eficaz. Un texto dejado en reposo unos días se lee con otros ojos. Cuando no hay días, sirven unas horas, o una noche. Por eso conviene planificar los plazos contando con el reposo, y no terminar el borrador la víspera.</p>
+<h3 id="cambio-de-formato">Cambio de formato</h3>
+<p>El texto se vuelve más ajeno si cambia de aspecto.</p>
+<ul>
+<li><strong>Imprimirlo.</strong> En papel se ve la página entera y se anota al margen.</li>
+<li><strong>Cambiar la tipografía, el tamaño o el ancho de columna.</strong> Las líneas se cortan en otros lugares y las frases dejan de reconocerse de memoria.</li>
+<li><strong>Leerlo en otro dispositivo o en otro lugar.</strong></li>
+</ul>
+<h3 id="lectura-en-voz-alta">Lectura en voz alta</h3>
+<p>Leer en voz alta obliga a pasar por todas las palabras, y el oído detecta lo que el ojo perdona: oraciones en que falta el aire, repeticiones, rimas involuntarias, conectores que no conectan. Una variante útil es hacer que lo lea un programa de síntesis de voz: la máquina no corrige lo que está mal ni suple lo que falta.</p>
+<h3 id="un-lector-ajeno">Un lector ajeno</h3>
+<p>Nada sustituye a otra persona. Para que su lectura sirva, conviene decirle qué se quiere saber. Tres preguntas dan más que un <em>¿qué te parece?</em>:</p>
+<ol>
+<li>¿Qué dirías que sostiene el texto?</li>
+<li>¿Dónde te perdiste o tuviste que releer?</li>
+<li>¿Qué te quedó sin responder?</li>
+</ol>
+<p>Si la respuesta a la primera no coincide con la tesis, el problema no es del lector.</p>
+<h3 id="el-esquema-inverso">El esquema inverso</h3>
+<p>Extraer el esquema de lo ya escrito (unidad 3, sección 9) es también una forma de distancia: obliga a mirar el texto desde fuera, como una lista de afirmaciones.</p>
+</section><section><h2 id="3-el-orden-de-lo-grande-a-lo-pequeño">3. El orden: de lo grande a lo pequeño</h2>
+<p>Se revisa de lo general a lo particular, porque cada decisión en un nivel alto deja sin objeto muchas decisiones de los niveles bajos. No tiene sentido pulir la puntuación de un párrafo que va a desaparecer.</p>
+<h3 id="las-ocho-capas">Las ocho capas</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Capa</th>
+<th>Pregunta central</th>
+<th>Unidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Argumento</td>
+<td>¿qué sostiene el texto y lo sostiene?</td>
+<td>6</td>
+</tr>
+<tr>
+<td>2. Estructura</td>
+<td>¿las partes están, sobran, están en orden?</td>
+<td>6 y 3</td>
+</tr>
+<tr>
+<td>3. Párrafos</td>
+<td>¿cada uno tiene una idea y la desarrolla?</td>
+<td>3</td>
+</tr>
+<tr>
+<td>4. Voces</td>
+<td>¿se sabe quién habla en cada oración?</td>
+<td>7 y 1</td>
+</tr>
+<tr>
+<td>5. Enlaces</td>
+<td>¿las oraciones se conectan como dicen conectarse?</td>
+<td>4</td>
+</tr>
+<tr>
+<td>6. Oraciones</td>
+<td>¿cada una se lee sin tropezar?</td>
+<td>1</td>
+</tr>
+<tr>
+<td>7. Estilo</td>
+<td>¿las palabras son precisas y necesarias?</td>
+<td>5</td>
+</tr>
+<tr>
+<td>8. Corrección y aparato</td>
+<td>¿puntuación, ortografía, referencias y formato están en regla?</td>
+<td>2 y 7</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="una-capa-por-lectura">Una capa por lectura</h3>
+<p>Cada capa pide una lectura distinta, con una sola pregunta. Intentar atenderlas todas a la vez hace que se atienda solo a la última, que es la más visible. Ocho lecturas parecen muchas, pero las primeras son rápidas, porque no se lee el texto palabra por palabra, y las últimas son mecánicas.</p>
+<h3 id="cuándo-se-puede-saltar-el-orden">Cuándo se puede saltar el orden</h3>
+<p>Al releer para una capa alta se ven erratas. Se pueden marcar, pero conviene no detenerse a arreglarlas: cada interrupción hace perder la vista de conjunto. La excepción es lo que se arregla en un segundo y volverá a molestar si se deja.</p>
+</section><section><h2 id="4-capas-1-y-2-argumento-y-estructura">4. Capas 1 y 2: argumento y estructura</h2>
+<p>En estas dos capas no se lee el texto entero: se trabaja con su esqueleto. Son las que más cambian un borrador y las que menos tiempo de lectura exigen.</p>
+<h3 id="capa-1-el-argumento">Capa 1: el argumento</h3>
+<p>Se aplican las ocho preguntas de la unidad 6, sección 9. Las tres primeras deciden si se puede seguir.</p>
+<ol>
+<li><strong>¿Puedo decir la tesis en una oración?</strong> Se escribe, sin mirar el texto.</li>
+<li><strong>¿Es la misma que anuncia la introducción y la misma que recogen las conclusiones?</strong> Se comparan las tres.</li>
+<li><strong>¿Responde a la pregunta que el texto plantea?</strong></li>
+</ol>
+<p>Es frecuente que la tesis de las conclusiones sea mejor que la de la introducción, porque se encontró escribiendo. En ese caso se reescribe la introducción, no las conclusiones.</p>
+<p>Después: ¿está la alternativa, y se le responde? ¿Se dice por qué importa?</p>
+<h3 id="capa-2-la-estructura">Capa 2: la estructura</h3>
+<p>Se hace el esquema inverso y la prueba de las primeras oraciones (unidad 3, sección 9). Con la lista de afirmaciones delante, se pregunta:</p>
+<ul>
+<li><strong>¿Suman la tesis?</strong> Leídas seguidas, las afirmaciones de las secciones tienen que dar la tesis.</li>
+<li><strong>¿Falta algún paso?</strong> Un salto entre dos afirmaciones indica un párrafo o una sección por escribir.</li>
+<li><strong>¿Sobra algo?</strong> Lo que no trabaja para la tesis sale, por interesante que sea.</li>
+<li><strong>¿El orden es el mejor?</strong> Se prueba a mover las piezas de la lista antes de mover los párrafos.</li>
+<li><strong>¿Las proporciones corresponden a la importancia?</strong> Un paso central despachado en un párrafo, o una digresión de tres páginas, se ven de inmediato en el esquema.</li>
+</ul>
+<h3 id="lo-que-duele">Lo que duele</h3>
+<p>En estas capas se toma la decisión más difícil de la revisión: eliminar algo que costó escribir y que está bien escrito, porque no pertenece a este texto. Ayuda guardarlo en un archivo aparte. Casi nunca se recupera, pero saber que no se ha destruido facilita cortarlo.</p>
+</section><section><h2 id="5-capas-3-a-5-párrafos-voces-y-enlaces">5. Capas 3 a 5: párrafos, voces y enlaces</h2>
+<p>Aquí se lee ya el texto completo, pero todavía por bloques. La atención está en lo que cada párrafo hace y en cómo se pasa de una oración a otra.</p>
+<h3 id="capa-3-los-párrafos">Capa 3: los párrafos</h3>
+<p>A cada párrafo se le hacen las siete preguntas de la unidad 3, sección 9. En la práctica, cuatro detectan casi todo.</p>
+<ol>
+<li>¿Puedo decir en una oración qué afirma?</li>
+<li>¿Esa oración está, y al principio?</li>
+<li>¿El resto la desarrolla, o hay oraciones que hablan de otra cosa?</li>
+<li>¿Termina en algo que importe?</li>
+</ol>
+<p>Y una quinta, de conjunto: ¿la extensión de los párrafos varía, o son todos iguales?</p>
+<h3 id="capa-4-las-voces">Capa 4: las voces</h3>
+<p>Se aplican las comprobaciones de la unidad 7, sección 11. La esencial es recorrer el texto preguntando quién habla en cada oración: la bibliografía, el material o quien escribe.</p>
+<ul>
+<li>Las oraciones sin dueño identificable se atribuyen o se asumen.</li>
+<li>Cada cita tiene introducción y comentario.</li>
+<li>En cada paráfrasis larga se ve dónde empieza y dónde termina.</li>
+<li>Frente a cada autor importante hay una posición.</li>
+</ul>
+<p>En esta capa se etiquetan también las funciones (unidad 1, sección 10). Un párrafo hecho solo de reportes necesita análisis; uno hecho solo de afirmaciones necesita evidencia.</p>
+<h3 id="capa-5-los-enlaces">Capa 5: los enlaces</h3>
+<p>Las tres operaciones de la unidad 4, sección 9.</p>
+<ul>
+<li><strong>Cadenas de referencia:</strong> cada pronombre, demostrativo y sujeto tácito tiene un solo antecedente posible. Cada <em>esto</em> se prueba a sustituir por un grupo nominal.</li>
+<li><strong>Conectores:</strong> para cada uno, qué relación promete y si esa relación existe. Los de relleno se suprimen.</li>
+<li><strong>Constancia:</strong> tiempos verbales, persona y términos se mantienen.</li>
+</ul>
+<p>Una comprobación rápida de esta capa es mirar el comienzo de cada oración de un párrafo: si empiezan por algo ya mencionado, el párrafo fluye; si cada una empieza por algo nuevo, salta.</p>
+</section><section><h2 id="6-capas-6-y-7-oraciones-y-estilo">6. Capas 6 y 7: oraciones y estilo</h2>
+<p>Son las capas de la edición. El texto ya dice lo que tiene que decir y en el orden correcto; ahora se trata de que lo diga sin estorbos.</p>
+<h3 id="capa-6-las-oraciones">Capa 6: las oraciones</h3>
+<p>No hace falta examinar todas. Se examinan las que al releer obligan a volver atrás, y a esas se les aplican las siete preguntas de la unidad 1, sección 9.</p>
+<ol>
+<li>¿Dónde está el verbo principal?</li>
+<li>¿Cuántos niveles de subordinación hay?</li>
+<li>¿Qué verbos están escondidos en sustantivos?</li>
+<li>¿En qué termina la oración?</li>
+<li>¿Las series son paralelas?</li>
+<li>¿A qué remite cada pronombre y cada relativo?</li>
+<li>¿La construcción se mantiene de principio a fin?</li>
+</ol>
+<p>Además, una mirada al conjunto: la longitud de las oraciones tiene que variar. Tres oraciones largas seguidas piden una corta.</p>
+<h3 id="capa-7-el-estilo">Capa 7: el estilo</h3>
+<p>Las seis búsquedas de la unidad 5, sección 9. Varias se pueden hacer con la función de búsqueda del procesador de textos, lo que las vuelve rápidas.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Qué buscar</th>
+<th>Términos de búsqueda</th>
+<th>Qué hacer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verbos vacíos</td>
+<td><em>realiz</em>, <em>llev</em> (a cabo), <em>efectu</em>, <em>produc</em>, <em>exist</em></td>
+<td>devolver la acción al verbo</td>
+</tr>
+<tr>
+<td>Valoraciones</td>
+<td><em>important</em>, <em>interesant</em>, <em>relevant</em>, <em>fundamental</em>, <em>clave</em>, <em>complej</em></td>
+<td>dar la razón o suprimir</td>
+</tr>
+<tr>
+<td>Reforzadores</td>
+<td><em>clar</em>, <em>evident</em>, <em>sin duda</em>, <em>obvi</em></td>
+<td>suprimir, o poner el argumento</td>
+</tr>
+<tr>
+<td>Relleno</td>
+<td><em>cabe</em>, <em>es importante señalar</em>, <em>en ese sentido</em>, <em>por otro lado</em></td>
+<td>suprimir</td>
+</tr>
+<tr>
+<td>Adverbios</td>
+<td><em>mente</em></td>
+<td>revisar uno por uno</td>
+</tr>
+<tr>
+<td>Comodines</td>
+<td><em>aspecto</em>, <em>tema</em>, <em>cuestión</em>, <em>ámbito</em>, <em>nivel</em>, <em>problemática</em></td>
+<td>sustituir por el nombre preciso</td>
+</tr>
+<tr>
+<td>Impersonales</td>
+<td><em>se considera</em>, <em>se ha señalado</em>, <em>se sabe</em></td>
+<td>decir quién</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="la-lista-personal">La lista personal</h3>
+<p>Cada persona tiene sus vicios: una muletilla, un conector favorito, una construcción que repite sin notarlo. Conviene llevar una lista propia y buscar esos términos en cada texto. Es la herramienta de revisión más rentable, porque los errores de uno mismo son los que uno menos ve.</p>
+<p>Una manera de construirla: reunir las correcciones que otros han hecho a textos anteriores, y anotar lo que se repite.</p>
+</section><section><h2 id="7-capa-8-corrección-y-aparato">7. Capa 8: corrección y aparato</h2>
+<p>La última capa es mecánica y no admite atajos. Sus errores son los únicos que cualquier lector detecta sin esfuerzo, y por eso pesan más de lo que merecen en la impresión que deja un texto.</p>
+<h3 id="puntuación">Puntuación</h3>
+<p>Las tres pasadas de la unidad 2, sección 10: primero los puntos, después punto y coma y dos puntos, por último las comas. En las comas, el orden es sujeto y verbo, incisos, inicio de oración, conectores y conjunciones.</p>
+<h3 id="ortografía-y-gramática">Ortografía y gramática</h3>
+<ul>
+<li><strong>El corrector automático</strong> detecta erratas, pero no las palabras que existen y están mal usadas (<em>halla</em> por <em>haya</em>, <em>sino</em> por <em>si no</em>, una tilde diacrítica). Se usa, y no se confía en él.</li>
+<li><strong>Concordancias:</strong> se revisan sobre todo donde el sujeto está lejos del verbo y donde un texto se ha reescrito, porque al cambiar un sustantivo suelen quedar adjetivos y verbos con el género o el número anteriores.</li>
+<li><strong>Restos de la edición:</strong> palabras duplicadas, frases a medio borrar, dos versiones de la misma oración una tras otra.</li>
+</ul>
+<h3 id="citas-y-referencias">Citas y referencias</h3>
+<ul>
+<li><strong>Correspondencia en las dos direcciones:</strong> cada referencia del texto está en la lista; cada entrada de la lista está citada.</li>
+<li><strong>Datos:</strong> años y grafía de los apellidos coinciden entre el texto y la lista.</li>
+<li><strong>Páginas</strong> en todas las citas textuales.</li>
+<li><strong>Formato</strong> uniforme según la norma elegida.</li>
+<li><strong>Citas textuales</strong> cotejadas con el original. Es tedioso y casi siempre aparece algún error.</li>
+</ul>
+<h3 id="elementos-no-textuales">Elementos no textuales</h3>
+<ul>
+<li><strong>Tablas y figuras:</strong> numeradas, con título, con fuente, y mencionadas en el texto antes de aparecer.</li>
+<li><strong>Notas:</strong> numeración correlativa; las llamadas en la posición que pide la norma.</li>
+<li><strong>Títulos y subtítulos:</strong> jerarquía coherente, sin punto final, con la misma construcción en cada nivel.</li>
+<li><strong>Remisiones internas:</strong> cada <em>véase la sección 3</em> y cada <em>como se dijo antes</em> remite a algo que sigue estando ahí después de los cambios.</li>
+</ul>
+<h3 id="lo-que-rodea-al-texto">Lo que rodea al texto</h3>
+<ul>
+<li><strong>Título:</strong> informativo; dice de qué trata el texto y, si se puede, qué sostiene.</li>
+<li><strong>Resumen:</strong> se escribe al final. Contiene el problema, lo que se hizo, lo que se sostiene y por qué importa; no anuncia, afirma.</li>
+<li><strong>Palabras clave:</strong> las que alguien usaría para buscar el texto.</li>
+<li><strong>Requisitos del destino:</strong> extensión, formato de archivo, anonimización, norma de citas. Se comprueban contra la convocatoria o las instrucciones de la revista, no de memoria.</li>
+</ul>
+</section><section><h2 id="8-cortar">8. Cortar</h2>
+<p>Casi todos los borradores mejoran si se acortan, y muchos tienen que acortarse para cumplir un límite. Cortar bien es quitar lo que el lector no echará de menos, en un orden que no dañe el argumento.</p>
+<h3 id="el-orden-de-los-cortes">El orden de los cortes</h3>
+<p>Se empieza por lo que más palabras ahorra y menos afecta.</p>
+<ol>
+<li><strong>Digresiones y secciones que no trabajan para la tesis.</strong> Un solo corte puede valer cientos de palabras.</li>
+<li><strong>Repeticiones:</strong> lo que se dice dos veces, en la introducción de una sección y en su cierre, o en dos secciones distintas.</li>
+<li><strong>Evidencia redundante:</strong> el tercer ejemplo de lo mismo, la segunda cita que dice lo que la primera.</li>
+<li><strong>Contexto que el lector ya tiene.</strong> Depende del público: lo que hay que explicar a un estudiante sobra ante especialistas.</li>
+<li><strong>Metadiscurso prescindible</strong> y oraciones de relleno.</li>
+<li><strong>Rodeos, dobletes y adverbios</strong>, palabra por palabra.</li>
+</ol>
+<p>El error habitual es empezar por el final de la lista: se pulen frases durante horas para ganar cien palabras, cuando había un párrafo entero que podía salir.</p>
+<h3 id="lo-que-no-se-corta">Lo que no se corta</h3>
+<p>Los pasos del razonamiento, las definiciones de los términos que se usan, la respuesta a la objeción principal, la evidencia de las afirmaciones centrales y las señales que orientan en un texto largo.</p>
+<h3 id="cuando-hay-que-alargar">Cuando hay que alargar</h3>
+<p>El problema contrario se resuelve del mismo modo, al revés: no se añaden palabras, se añade contenido. Lo que suele faltar en un texto corto es análisis de la evidencia, consideración de alternativas y ejemplos. Inflar las oraciones lo alarga y lo empeora.</p>
+</section><section><h2 id="9-revisar-con-otros">9. Revisar con otros</h2>
+<p>Un texto académico pasa por muchas manos antes de publicarse: asesores, colegas, evaluadores. Saber recibir comentarios y saber darlos es parte del oficio.</p>
+<h3 id="recibir-comentarios">Recibir comentarios</h3>
+<ul>
+<li><strong>Separar el comentario de la solución.</strong> Quien comenta suele acertar al señalar dónde hay un problema y con menos frecuencia al proponer cómo arreglarlo. Un <em>no entiendo este párrafo</em> es un dato; el arreglo es cosa de quien escribe.</li>
+<li><strong>Tomar en serio las confusiones.</strong> Si un lector entendió otra cosa, el texto lo permitía. Explicarle de palabra lo que se quiso decir no arregla nada: la explicación tiene que entrar en el texto.</li>
+<li><strong>Buscar patrones.</strong> Un comentario aislado puede ser una preferencia; el mismo comentario de dos lectores es un problema.</li>
+<li><strong>Dejar pasar un día</strong> antes de responder o de decidir que el lector se equivoca.</li>
+</ul>
+<h3 id="responder-a-una-evaluación">Responder a una evaluación</h3>
+<p>Cuando una revista devuelve un texto con observaciones, la respuesta acompaña a la nueva versión y sigue una forma establecida.</p>
+<ol>
+<li>Se reproduce cada observación.</li>
+<li>Se responde a cada una, por separado.</li>
+<li>Se indica qué se cambió y dónde, o se explica con razones por qué no se cambió.</li>
+</ol>
+<p>El tono es el de la sección 6 de la unidad 7: se discute la observación, no al evaluador. Se puede no aceptar una sugerencia, pero hay que mostrar que se ha considerado.</p>
+<h3 id="dar-comentarios">Dar comentarios</h3>
+<ul>
+<li><strong>Empezar por lo que el texto sostiene</strong>, dicho con palabras propias. Permite al autor comprobar si se le entendió.</li>
+<li><strong>Ir de lo grande a lo pequeño.</strong> Señalar veinte comas en un texto cuyo argumento no se sostiene es un mal servicio.</li>
+<li><strong>Ser concreto.</strong> <em>Aquí no sé si quien habla eres tú o el autor citado</em> ayuda; <em>falta claridad</em> no.</li>
+<li><strong>Describir el efecto en el lector</strong> antes que dictar la solución: <em>al llegar aquí esperaba un ejemplo</em>.</li>
+<li><strong>Decir también lo que funciona</strong>, para que no se pierda en la reescritura.</li>
+</ul>
+<h3 id="herramientas-automáticas">Herramientas automáticas</h3>
+<p>Los correctores y los asistentes basados en modelos de lenguaje pueden servir en las capas bajas (erratas, concordancias, repeticiones, oraciones largas) y como lector de prueba al que preguntar qué entiende que sostiene un texto. Tienen tres límites que conviene tener presentes: no conocen el material ni el campo como quien escribe; tienden a uniformar el estilo; y pueden introducir errores con apariencia de corrección. Lo dicho en la unidad 7 sobre verificación y sobre las normas de cada institución vale también aquí.</p>
+</section><section><h2 id="10-cuándo-terminar">10. Cuándo terminar</h2>
+<p>Un texto no se termina: se entrega. La revisión podría continuar siempre, y hay un punto en que deja de mejorar el texto y empieza solo a cambiarlo.</p>
+<h3 id="señales-de-que-ya-está">Señales de que ya está</h3>
+<ul>
+<li>La tesis se puede decir en una oración, y es la misma en la introducción y en las conclusiones.</li>
+<li>La prueba de las primeras oraciones da un resumen del argumento.</li>
+<li>Un lector ajeno dice que el texto sostiene lo que se quería que sostuviera.</li>
+<li>Las últimas lecturas solo producen cambios de palabras, y algunos deshacen cambios anteriores.</li>
+</ul>
+<h3 id="señales-de-que-todavía-no">Señales de que todavía no</h3>
+<ul>
+<li>Todavía se están moviendo párrafos.</li>
+<li>Hay secciones que se saltan al releer.</li>
+<li>No se sabe cómo titularlo.</li>
+</ul>
+<h3 id="el-perfeccionismo">El perfeccionismo</h3>
+<p>Postergar la entrega porque el texto podría ser mejor es una forma frecuente de no terminar. Dos recordatorios ayudan. Un texto entregado puede ser discutido, corregido y continuado; uno que no se entrega no existe para nadie. Y la versión siguiente casi nunca se escribe mejor en soledad que después de que alguien haya leído esta.</p>
+</section><section><h2 id="11-lista-de-control">11. Lista de control</h2>
+<p>La lista reúne en una página las comprobaciones de todo el curso, en el orden en que se aplican. No sustituye a las unidades: sirve para no olvidar ninguna capa.</p>
+<h3 id="argumento">Argumento</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Puedo decir la tesis en una oración.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>La tesis se puede negar.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Es la misma en la introducción y en las conclusiones.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Responde a la pregunta que el texto plantea.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Cada razón tiene evidencia que el lector puede ver.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>La alternativa principal está considerada y respondida.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Se dice por qué importa.</span></label></li>
+</ul>
+<h3 id="estructura">Estructura</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Las afirmaciones de las secciones, leídas seguidas, suman la tesis.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>No falta ningún paso ni sobra ninguna sección.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>La introducción sitúa, plantea el problema y anuncia.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las conclusiones responden y no añaden evidencia nueva.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las proporciones corresponden a la importancia de cada parte.</span></label></li>
+</ul>
+<h3 id="párrafos">Párrafos</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Cada párrafo tiene una idea, enunciada en una oración visible.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las primeras oraciones, leídas seguidas, cuentan el argumento.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Ningún párrafo termina en una cita sin comentar.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>La extensión de los párrafos varía.</span></label></li>
+</ul>
+<h3 id="voces">Voces</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>En cada oración se sabe quién habla.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Cada cita está introducida y comentada.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las paráfrasis están reformuladas de verdad y atribuidas.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Frente a cada autor importante hay una posición.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Los verbos de reporte dicen lo que quiero decir.</span></label></li>
+</ul>
+<h3 id="enlaces">Enlaces</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Cada pronombre y cada <em>esto</em> tienen un referente único.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Cada conector expresa una relación que existe.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Tiempos, persona y términos se mantienen.</span></label></li>
+</ul>
+<h3 id="oraciones">Oraciones</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>El verbo principal aparece pronto.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>No hay más de dos niveles de subordinación donde no hacen falta.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las oraciones terminan en lo que importa.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las series son paralelas.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>La longitud de las oraciones varía.</span></label></li>
+</ul>
+<h3 id="estilo">Estilo</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Los verbos expresan acciones; no hay cadenas de nominalizaciones.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las valoraciones tienen su razón o se han suprimido.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Cada afirmación tiene la fuerza que la evidencia permite.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>No queda relleno.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>He buscado los términos de mi lista personal.</span></label></li>
+</ul>
+<h3 id="corrección-y-aparato">Corrección y aparato</h3>
+<ul>
+<li class="tarea"><label><input type="checkbox"> <span>Puntuación revisada en tres pasadas.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Ortografía y concordancias revisadas, no solo con el corrector.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Cada referencia del texto está en la lista, y a la inversa.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Las citas textuales están cotejadas y llevan página.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Tablas, figuras, notas y remisiones internas están en orden.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Título, resumen y palabras clave están escritos al final.</span></label></li>
+<li class="tarea"><label><input type="checkbox"> <span>Se cumplen los requisitos de extensión y formato del destino.</span></label></li>
+</ul>
+</section><section><h2 id="12-ejercicio-final">12. Ejercicio final</h2>
+<p>Este ejercicio recorre las capas sobre un texto breve. El texto, sus datos y sus autores son inventados. Conviene hacerlo por escrito, una capa por lectura, antes de consultar la solución.</p>
+<h3 id="el-borrador">El borrador</h3>
+<p><strong>Las ferias de arte en Lima</strong></p>
+<p><em>(1) En la actualidad, el tema de las ferias de arte resulta sumamente importante a nivel del mercado. Las ferias de arte empezaron en Lima en 2013. Como señala García (2015) las ferias han transformado el mercado, sin embargo, hay que tener en cuenta que también existen las galerías.</em></p>
+<p><em>(2) Se realizaron ocho entrevistas a galeristas. «La feria es la semana en que vendemos lo que no vendemos en todo el año». Asimismo, cabe mencionar que los alquileres de los locales han subido mucho en los últimos años, lo cual es un problema para los espacios independientes, que por otro lado surgieron hacia 2010.</em></p>
+<p><em>(3) López (2012) dice que el mercado era un asunto entre conocidos. Él demuestra que los coleccionistas eran pocos. En ese sentido, las ferias son eventos donde asisten muchas personas, por lo tanto el mercado se ha democratizado.</em></p>
+<p><em>(4) En conclusión, las ferias son un fenómeno complejo que presenta diversos aspectos y que merece seguir siendo estudiado.</em></p>
+<h3 id="las-tareas">Las tareas</h3>
+<ol>
+<li><strong>Capa 1.</strong> Intenta decir la tesis en una oración. ¿La tiene el borrador? ¿Qué tesis podría sostener con el material que menciona?</li>
+<li><strong>Capa 2.</strong> Haz el esquema inverso: una oración por párrafo que diga qué afirma. ¿Qué sobra? ¿Qué falta?</li>
+<li><strong>Capas 3 a 5.</strong> Señala los problemas de párrafo, de voces y de enlaces.</li>
+<li><strong>Capas 6 a 8.</strong> Señala los problemas de oración, estilo y puntuación.</li>
+<li><strong>Reescribe</strong> el texto en unos tres párrafos. Indica qué contenido has tenido que suponer.</li>
+</ol>
+<details class="solucionario" id="solucionario"><summary>Ver el solucionario</summary>
+<p><strong>Capa 1.</strong> El borrador no tiene tesis. El título y la primera oración anuncian un tema; la conclusión dice que es complejo. La única afirmación discutible es <em>el mercado se ha democratizado</em>, al final del párrafo 3, y no está sostenida. Con el material mencionado (ocho entrevistas, el testimonio sobre la semana de ventas, el contraste con López) se podría sostener algo como: <em>las ferias no ampliaron el mercado limeño; concentraron en una semana las ventas de las mismas galerías</em>.</p>
+<p><strong>Capa 2.</strong> Esquema inverso:</p>
+<ol>
+<li>Las ferias son importantes; empezaron en 2013; García dice que transformaron el mercado; también hay galerías.</li>
+<li>Se hicieron entrevistas; una cita; los alquileres subieron; los espacios independientes surgieron en 2010.</li>
+<li>López dice que el mercado era entre conocidos; a las ferias va mucha gente; el mercado se democratizó.</li>
+<li>Es un tema complejo.</li>
+</ol>
+<p>Ningún párrafo tiene una sola idea. Sobran los alquileres y los espacios independientes, que no se relacionan con nada. Faltan la pregunta, la tesis, el análisis del testimonio, la consideración de una alternativa y una conclusión que responda.</p>
+<p><strong>Capas 3 a 5.</strong></p>
+<ul>
+<li><strong>Párrafos:</strong> ninguno tiene oración temática; el 2 contiene cuatro asuntos; el 4 es un cierre vacío.</li>
+<li><strong>Voces:</strong> la cita del párrafo 2 está huérfana, sin atribución ni comentario; <em>Él demuestra</em> compromete a quien escribe y es innecesario tras <em>López dice</em>; no hay posición frente a García ni frente a López; <em>Se realizaron</em> no dice quién.</li>
+<li><strong>Enlaces:</strong> <em>sin embargo</em> no opone nada (que existan galerías no contradice que las ferias transformen el mercado); <em>Asimismo</em>, <em>cabe mencionar</em> y <em>por otro lado</em> son relleno; <em>En ese sentido</em> no remite a ningún sentido; <em>por lo tanto</em> presenta como deducción un salto: que asista mucha gente no implica que compre más gente.</li>
+</ul>
+<p><strong>Capas 6 a 8.</strong></p>
+<ul>
+<li><strong>Oraciones:</strong> <em>eventos donde asisten</em> debe ser <em>a los que asisten</em>; la última oración del párrafo 2 encadena tres ideas con <em>lo cual</em>, <em>que</em> y <em>por otro lado</em>.</li>
+<li><strong>Estilo:</strong> <em>En la actualidad</em>, <em>el tema de</em>, <em>resulta sumamente importante</em>, <em>a nivel del mercado</em>; <em>un fenómeno complejo que presenta diversos aspectos</em>; <em>mucho</em>, <em>muchas personas</em> sin cifra; <em>es un problema</em> sin decir cuál.</li>
+<li><strong>Puntuación:</strong> falta la coma tras el inciso <em>Como señala García (2015)</em>; <em>sin embargo</em> está entre comas uniendo dos oraciones (debe ir precedido de punto o punto y coma); la cita lleva el punto dentro de las comillas; <em>por lo tanto</em> sin coma después y con coma delante donde corresponde punto y coma.</li>
+<li><strong>Razonamiento:</strong> la conclusión del párrafo 3 es un caso de <em>no se sigue</em> (unidad 6, sección 7).</li>
+</ul>
+<p><strong>Una reescritura posible.</strong></p>
+<p><em>Desde que en 2013 se celebró la primera feria de arte en Lima, suele darse por hecho que el mercado local se ha ampliado. García (2015) habla de una transformación, y la imagen de los pabellones llenos parece confirmarlo. Las ocho entrevistas que realizamos a galeristas sugieren otra cosa: las ferias no han traído compradores nuevos, sino que han concentrado en una semana las ventas de los que ya había.</em></p>
+<p><em>«La feria es la semana en que vendemos lo que no vendemos en todo el año», dice una de las entrevistadas. La frase no describe un aumento, sino un desplazamiento: lo que antes se vendía a lo largo de doce meses se vende ahora en siete días. Las demás galeristas coinciden, y varias añaden que sus compradores de la feria son los mismos que visitaban la galería. López (2012) había descrito el mercado de los años ochenta como un asunto entre conocidos; treinta años después, el círculo parece haberse reunido en otro lugar más que haberse abierto.</em></p>
+<p><em>Podría objetarse que a las ferias asiste un público mucho más numeroso que el de las galerías, y es cierto. Pero asistir no es comprar, y nuestras entrevistas no registran ventas a personas ajenas al circuito. Ocho testimonios de una sola parte del mercado no bastan para afirmarlo con carácter general; sí bastan para poner en duda que la visibilidad de las ferias equivalga a una democratización del coleccionismo.</em></p>
+<p><strong>Contenido supuesto por la reescritura:</strong> que las demás entrevistadas coinciden, que los compradores de la feria son los de la galería y que no hay ventas registradas a personas ajenas al circuito. En un texto real, cada una de esas afirmaciones tendría que salir del material. El ejercicio muestra así lo que la revisión suele descubrir: que al borrador no le faltaba estilo, sino decidir qué decían sus datos.</p>
+</details>
+</section><section><h2 id="obras-de-referencia">Obras de referencia</h2>
+<p>El modelo de Flower y Hayes se comprobó en línea para esta unidad. Las demás fichas se citan de memoria o proceden de <em>Bocetar antes de escribir</em>.</p>
+<ul>
+<li>Linda Flower y John R. Hayes, «A Cognitive Process Theory of Writing», <em>College Composition and Communication</em>, 1981 (<a href="https://patthomson.net/2026/03/22/the-process-of-writing/">comentario reciente</a>). Los tres procesos de la escritura y su carácter recursivo.</li>
+<li>Howard S. Becker, <em>Manual de escritura para científicos sociales</em>, Siglo XXI, 2011. La reescritura como parte normal del trabajo y el papel de los lectores.</li>
+<li>Daniel Cassany, <em>La cocina de la escritura</em>, Anagrama, 1995. Técnicas de revisión y listas de control.</li>
+<li>Carlos Zevallos Trigoso, <em>Bocetar antes de escribir</em>, PUCP, 2026. La revisión en orden inverso al de la escritura y el cotejo entre texto, boceto y diseño.</li>
+<li>Wayne C. Booth, Gregory G. Colomb y Joseph M. Williams, <em>Cómo convertirse en un hábil investigador</em>, Gedisa, 2001. Revisar el argumento antes que la prosa.</li>
+</ul></section></article>
+    <footer class="pie-unidad"><a class="ant" href="unidad-07.html">← Unidad 7</a><a href="index.html">Programa</a><span></span></footer>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
