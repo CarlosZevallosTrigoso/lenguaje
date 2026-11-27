@@ -1,6 +1,6 @@
 # Lenguaje
 
-Curso de escritura en ocho unidades, de la oración al texto. Sitio estático pensado para GitHub Pages.
+Curso de escritura con una apertura (`unidad-00`) y ocho unidades, de la oración al texto. Sitio estático pensado para GitHub Pages.
 
 ## Estructura
 

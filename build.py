@@ -10,6 +10,7 @@ from markdown.extensions.toc import slugify_unicode
 
 RAIZ = pathlib.Path(__file__).parent
 PROGRAMA = [
+    (0, "Escribir y hablar", "Por qué la escritura se aprende", "Qué comparten la escritura y la oralidad, en qué contrastan y qué exige cada contraste."),
     (1, "La oración", "Estructura y tipos", "Analizar cualquier oración y saber por qué falla."),
     (2, "La puntuación", "Sintaxis y sentido", "Puntuar por sintaxis y sentido, no por respiración."),
     (3, "El párrafo", "Unidad y desarrollo", "Unidad, desarrollo y extensión."),
@@ -19,6 +20,9 @@ PROGRAMA = [
     (7, "Las voces ajenas", "Citar y posicionarse", "Cita, paráfrasis, discurso referido y posición propia."),
     (8, "Revisión", "Reescribir por capas", "Un método para reescribir un borrador por capas."),
 ]
+
+def etiqueta(n):
+    return "Apertura" if n == 0 else f"Unidad {n}"
 
 def leer(ruta):
     texto = ruta.read_text(encoding="utf-8")
@@ -73,19 +77,19 @@ def construir_unidad(ruta, disponibles):
         hijos = "".join(f'<li><a href="#{h["id"]}">{h["name"]}</a></li>' for h in t["children"] if h["id"] != "solucionario")
         indice += f'<li><a href="#{t["id"]}">{t["name"]}</a>' + (f"<ol>{hijos}</ol>" if hijos else "") + "</li>"
 
-    ant = f'<a class="ant" href="unidad-{n-1:02d}.html">← Unidad {n-1}</a>' if (n - 1) in disponibles else "<span></span>"
-    sig = f'<a class="sig" href="unidad-{n+1:02d}.html">Unidad {n+1} →</a>' if (n + 1) in disponibles else ('<span></span>' if n == PROGRAMA[-1][0] else '<span class="pronto">La unidad siguiente está en preparación</span>')
+    ant = f'<a class="ant" href="unidad-{n-1:02d}.html">← {etiqueta(n-1)}</a>' if (n - 1) in disponibles else "<span></span>"
+    sig = f'<a class="sig" href="unidad-{n+1:02d}.html">{etiqueta(n+1)} →</a>' if (n + 1) in disponibles else ('<span></span>' if n == PROGRAMA[-1][0] else '<span class="pronto">La unidad siguiente está en preparación</span>')
     contenido = f"""<div class="progreso"><span id="barra"></span></div>
 <header class="barra-sup">
   <a class="marca" href="index.html">Lenguaje</a>
-  <span class="donde">Unidad {n} · {html.escape(meta["titulo"])}</span>
+  <span class="donde">{etiqueta(n)} · {html.escape(meta["titulo"])}</span>
   <button id="abrir-indice" aria-controls="indice" aria-expanded="false">Índice</button>
 </header>
 <div class="marco">
   <nav id="indice" aria-label="Índice de la unidad"><p class="rotulo">En esta unidad</p><ol>{indice}</ol></nav>
   <main>
     <header class="portada-unidad">
-      <p class="rotulo">Unidad {n}</p>
+      <p class="rotulo">{etiqueta(n)}</p>
       <h1>{html.escape(meta["titulo"])}</h1>
       <p class="sub">{html.escape(meta.get("subtitulo", ""))}</p>
       <p class="resumen">{html.escape(meta.get("resumen", ""))}</p>
@@ -95,7 +99,7 @@ def construir_unidad(ruta, disponibles):
   </main>
 </div>"""
     (RAIZ / f"unidad-{n:02d}.html").write_text(
-        pagina(f'{meta["titulo"]} · Unidad {n} · Lenguaje', contenido, "unidad"), encoding="utf-8")
+        pagina(f'{meta["titulo"]} · {etiqueta(n)} · Lenguaje', contenido, "unidad"), encoding="utf-8")
 
 def construir_portada(disponibles):
     filas = ""
@@ -111,7 +115,7 @@ def construir_portada(disponibles):
     <p class="lema">De la oración al texto: un repaso a fondo de la gramática y la redacción que sostienen la escritura académica.</p>
   </header>
   <section class="sobre">
-    <p>El curso avanza en ocho unidades, de la unidad más pequeña con sentido completo a la revisión de un borrador entero. La terminología sigue la <i>Nueva gramática de la lengua española</i> (RAE-ASALE), con las equivalencias tradicionales cuando difieren.</p>
+    <p>El curso tiene una apertura y ocho unidades. La apertura explica por qué la escritura exige lo que exige; las unidades van de la oración, la unidad más pequeña con sentido completo, a la revisión de un borrador entero. La terminología sigue la <i>Nueva gramática de la lengua española</i> (RAE-ASALE), con las equivalencias tradicionales cuando difieren.</p>
     <p>Cada unidad tiene la misma forma: los conceptos con su nombre técnico, ejemplos tomados de la prosa de ciencias sociales y artes, los errores característicos y ejercicios con solucionario.</p>
   </section>
   <h2 class="rotulo">Programa</h2>
