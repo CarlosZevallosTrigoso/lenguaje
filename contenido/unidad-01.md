@@ -189,7 +189,7 @@ El **complemento agente** aparece en las oraciones pasivas, introducido por *por
 
 ## 4. Tipos de oración según la modalidad
 
-La modalidad es la actitud del hablante ante lo que dice, y la gramática la marca con el modo verbal, el orden de palabras, la entonación y los signos de puntuación. Es la primera de las tres clasificaciones de la oración; las otras dos (por el predicado y por la complejidad) ocupan las secciones 5 a 7.
+La modalidad es la actitud del hablante ante lo que dice, y la gramática la marca con el modo verbal, el orden de palabras, la entonación y los signos de puntuación. Es la primera de las tres clasificaciones de la oración; las otras dos (por el predicado y por la complejidad) ocupan las secciones 5 a 7. La sección 10 añade una cuarta, que no es gramatical: por lo que la oración hace en el argumento.
 
 | Tipo | Qué hace el hablante | Marcas | Ejemplo |
 | --- | --- | --- | --- |
@@ -654,9 +654,121 @@ Reescritura:
 
 Son tres oraciones. Cada una tiene su verbo cerca del sujeto, empieza en algo ya dicho (*Este trabajo*, *En ese campo*, *El resultado*) y termina en lo nuevo. La tesis ocupa ahora una oración principal y el final del párrafo.
 
-## 10. Ejercicios
+## 10. Tipos de oración según lo que hacen en el texto
 
-Cinco series, de menor a mayor dificultad; el solucionario está al final de la sección. Las reescrituras de la serie E admiten varias soluciones: lo que importa es que el diagnóstico coincida.
+Las tres clasificaciones anteriores son gramaticales: dicen cómo está construida una oración. En un texto académico importa además una cuarta, que no depende de la forma sino del trabajo que la oración hace en el argumento: reportar, analizar, afirmar o conceder. Esta sección la toma del manual *Bocetar antes de escribir*, de Carlos Zevallos Trigoso, y la enlaza con la gramática de las secciones 4 a 7.
+
+El punto de partida es que en un texto académico ninguna oración está de adorno. Cada una hace algo que el lector tiene que poder reconocer, y para comprobarlo bastan dos preguntas: quién habla y qué hace.
+
+### Primera pregunta: quién habla
+
+Un texto académico es una conversación con otros textos y con aquello que se estudia. En cada oración suena una de tres voces.
+
+| Voz | Qué aporta | Marcas |
+| --- | --- | --- |
+| La bibliografía | lo que otros han dicho | *sostiene que*, *según*, *para*, *como señala* |
+| El material | lo que hay en el caso, la obra, el archivo o el campo | *la obra muestra*, *el expediente registra*, *en la entrevista, X cuenta que*, *los datos indican* |
+| Quien escribe | lo que el texto sostiene por cuenta propia | sin atribución; *esto supone que*, *sugiero que*, *sostenemos que* |
+
+Las voces pueden convivir en una oración si una marca separa los tramos (*El mercado, como señala García, es reciente, pero eso no explica su tamaño*). Lo que no puede ocurrir es que una oración diga algo fuerte y no se sepa de quién es.
+
+**El caso que más confunde** es la voz del material. La obra, el artista o el informante dicen cosas, y es fácil dejarlas pasar como propias o, al revés, atribuir al material lo que en realidad es análisis.
+
+- *La instalación critica el extractivismo.* Parece una descripción y es una interpretación de quien escribe.
+- *La instalación reúne tubos de PVC y mapas catastrales.* Es material: cualquiera puede ir a verlo.
+- *Esa reunión de tubos y mapas puede leerse, sugiero, como una crítica del extractivismo.* Separa las dos voces.
+
+**Cita de voz y cita de apoyo.** No toda referencia presta la voz. La que va delante y con verbo (*Poole sostiene que...*) hace hablar a otro. La que va detrás y entre paréntesis, al cierre de una oración propia (*... (Poole 1997)*), solo indica que otros respaldan lo que quien escribe afirma.
+
+### Segunda pregunta: qué hace
+
+| Función | Qué hace la oración | Quién suele hablar | Marcas típicas |
+| --- | --- | --- | --- |
+| Reporta | dice lo que dice otro o lo que hay en el material | la bibliografía o el material | *X sostiene que*, *según X*, *la obra muestra*, *en el campo* |
+| Analiza | dice qué significa o qué implica lo reportado | quien escribe | *es decir*, *esto supone que*, *de ahí que*, *lo que indica que* |
+| Afirma | sostiene algo propio que alguien podría discutir | quien escribe | sin atribución; *sugiero que*, *sostengo que* |
+| Concede | reconoce lo que la postura contraria tiene de razón antes de replicarle | quien escribe, dando lugar a otro | *es cierto que*, *podría objetarse que*, *aunque*, *si bien* |
+
+A estas cuatro se suman las oraciones que **organizan** (*Veamos ahora el segundo caso*; *Esta sección se divide en tres partes*). Ordenan la lectura y no forman parte del argumento: son necesarias en textos largos, pero no cuentan como contenido.
+
+La regla de trabajo es **una oración, una función**. Una oración que reporta y analiza a la vez suele dejar al lector sin saber dónde termina lo que dijo el autor citado y dónde empieza lo que añade quien escribe.
+
+### Cómo dependen unas de otras
+
+Las cuatro funciones no son independientes, y sus dependencias sirven para detectar lo que le falta a un párrafo.
+
+- **La que analiza depende de una que reporta.** Dice qué significa algo que ya se mostró, y por eso mira hacia atrás. Un análisis sin reporte previo es una interpretación de nada.
+- **La que afirma no depende de ninguna para entenderse, pero exige apoyo.** Si el párrafo no la sostiene con reportes y análisis, es una opinión.
+- **La que concede va seguida de una réplica.** Si no la sigue nada, no es una concesión: es una rendición.
+- **La que reporta, sola, no argumenta.** Un párrafo hecho solo de reportes es un resumen.
+
+Estas dependencias coinciden con el esquema del párrafo de evidencia y análisis (unidad 3, sección 4): las oraciones que afirman abren y cierran, las que reportan son la evidencia, las que analizan y conceden son el análisis. La coincidencia es el caso más limpio, no una regla; por eso conviene hacer las dos preguntas por separado.
+
+### La gramática de cada función
+
+Cada función tiene construcciones características, que son las de las secciones anteriores vistas desde su uso.
+
+**Reportar.** La forma básica es un verbo de decir más una subordinada sustantiva (sección 7): *Bourdieu sostiene que el campo es autónomo*. El verbo va en presente cuando se refiere lo que dice un texto. La decisión importante es qué verbo se elige, porque el verbo no es neutro: dice cuánto se compromete el autor citado y, a veces, cuánto se compromete quien cita.
+
+| Clase | Verbos | Qué comunican |
+| --- | --- | --- |
+| Neutros | *dice*, *escribe*, *señala*, *plantea*, *indica* | solo atribuyen |
+| De compromiso fuerte | *sostiene*, *afirma*, *defiende*, *insiste en*, *argumenta* | el autor citado se compromete con lo dicho |
+| Tentativos | *sugiere*, *propone*, *apunta*, *se pregunta si* | el autor citado no lo da por cerrado |
+| Que dan lo dicho por cierto | *muestra*, *demuestra*, *revela*, *advierte*, *reconoce*, *descubre* | quien cita acepta que lo dicho es verdad |
+| De distancia | *pretende*, *supone*, *da por sentado*, *asume*, *cree* | quien cita no lo acepta, o lo pone en duda |
+
+*García demuestra que no hay mercado* y *García pretende que no hay mercado* reportan lo mismo y toman posiciones opuestas. Usar *demuestra* por variar, cuando solo se quiere decir *sostiene*, compromete a quien escribe con una tesis que quizá vaya a discutir en el párrafo siguiente.
+
+El reporte del material usa otros verbos, y la misma advertencia vale: *la entrevista registra*, *el catálogo incluye*, *la fotografía muestra* describen; *la obra denuncia*, *la imagen cuestiona* ya interpretan.
+
+**Analizar.** Suele empezar con un elemento que recoge lo reportado (*esto*, *esa frase*, *tal diferencia*) seguido de un verbo de significado inferencial: *supone*, *implica*, *indica*, *permite ver*, *sugiere*, *equivale a*. Es el lugar natural de la modalización (sección 4): *Esto podría indicar*, *Cabe leerlo como*.
+
+**Afirmar.** Es una declarativa sin atribución. Su prueba es la negación: si alguien podría sostener lo contrario, es una afirmación; si no, es un tema o una obviedad. *El mercado limeño es un fenómeno complejo* no se puede negar. *El mercado limeño funciona como instancia de consagración* sí.
+
+El grado de compromiso se regula con el verbo: *sostengo que* y *propongo que* para lo que se va a defender; *sugiero que* y *cabría pensar que* para lo tentativo. Graduar no es debilitar: es decir con exactitud cuánto se puede sostener.
+
+**Conceder.** Tiene dos construcciones. La subordinada concesiva (*Aunque el corpus es pequeño, permite comparar*) concede y replica en la misma oración, y deja la concesión en segundo plano. La secuencia de dos oraciones (*Es cierto que el corpus es pequeño. Pero permite comparar*) le da a la objeción una oración entera, y por eso la toma más en serio. Con *aunque*, el indicativo concede un hecho y el subjuntivo lo concede como hipótesis (sección 7).
+
+### Forma y función no coinciden
+
+Igual que la modalidad no coincide con el acto de habla (sección 4), la construcción gramatical no determina la función. Una pregunta puede afirmar (*¿Acaso puede hablarse de mercado sin compradores?*). Una oración con forma de reporte puede esconder una afirmación propia (*Como es sabido, el arte contemporáneo es elitista*, donde nadie en particular lo sabe). Y una oración sin ninguna marca puede ser reporte del material si es una descripción que cualquiera puede comprobar.
+
+Por eso las marcas de las tablas son indicios y no pruebas. La pregunta que decide es siempre la misma: si esto resulta falso, ¿quién se equivocó?
+
+### Un párrafo etiquetado
+
+*(1) Las galerías limeñas cumplen funciones que en otros países asumen los museos. (2) Financian la producción de obra nueva, publican los únicos catálogos que circulan y conservan en sus depósitos piezas que ninguna colección pública ha adquirido. (3) Una galerista lo describe sin rodeos: «Somos archivo porque nadie más quiere serlo». (4) La frase presenta como una carga lo que es también una forma de poder: quien conserva decide qué se recordará. (5) Podría objetarse que las galerías solo llenan un vacío que no crearon. (6) Pero llenarlo con criterio comercial tiene consecuencias, y la principal es que la historia reciente del arte local queda escrita por quienes lo venden.*
+
+| Oración | Quién habla | Qué hace |
+| --- | --- | --- |
+| 1 | quien escribe | afirma |
+| 2 | el material | reporta (descripción comprobable) |
+| 3 | el material | reporta (testimonio) |
+| 4 | quien escribe | analiza la oración 3 |
+| 5 | quien escribe, dando lugar a otro | concede |
+| 6 | quien escribe | replica y afirma |
+
+### Lo que revela el etiquetado
+
+Etiquetar las oraciones de un párrafo propio muestra defectos que la lectura corrida no deja ver.
+
+| Lo que aparece | Qué significa |
+| --- | --- |
+| Solo reportes | es un resumen: falta decir qué se sigue de lo reportado |
+| Solo afirmaciones | es una opinión: falta mostrar |
+| Reporte sin análisis después | la cita o el dato quedaron sin interpretar |
+| Análisis sin reporte antes | se interpreta algo que el lector no ha visto |
+| Concesión sin réplica | el texto le dio la razón a la objeción |
+| Oración sin voz identificable | el lector no sabe a quién atribuirla |
+| Interpretación con forma de descripción | una afirmación propia se presenta como hecho |
+| Oraciones que no hacen nada | relleno: se pueden suprimir |
+
+La unidad 7, sobre las voces ajenas, desarrolla la primera pregunta; la unidad 6, sobre la argumentación, desarrolla la segunda.
+
+## 11. Ejercicios
+
+Seis series, de menor a mayor dificultad; el solucionario está al final de la sección. Las reescrituras de la serie E admiten varias soluciones: lo que importa es que el diagnóstico coincida.
 
 ### A. Identificar el sujeto
 
@@ -718,6 +830,19 @@ Aplica las siete preguntas de la sección 9.
 3. El proyecto busca documentar las obras, el análisis de su recepción y que se difundan los resultados.
 4. La hipótesis de que la ausencia de instituciones públicas que regulen las condiciones en que los artistas que recién egresan negocian con las galerías explica la precariedad se sostiene en las entrevistas.
 
+### F. Voz y función
+
+Indica quién habla y qué hace cada oración (reporta, analiza, afirma, concede u organiza). Señala también las que tengan un problema.
+
+1. Según Becker, toda obra de arte es el resultado de una cadena de cooperación.
+2. El catálogo de 1996 incluye catorce reproducciones y un texto sin firma.
+3. Que el texto no lleve firma sugiere que la galería hablaba como institución y no a través de un crítico.
+4. Es cierto que no todos los catálogos de la época prescinden de la firma.
+5. La fotografía denuncia la precariedad del barrio.
+6. Como es sabido, el mercado del arte es un espacio de especulación.
+7. Sostenemos que el catálogo fue, en esos años, el principal instrumento de legitimación de las galerías.
+8. Pasemos ahora al segundo grupo de catálogos.
+
 ### Solucionario
 
 **Serie A**
@@ -770,6 +895,17 @@ Aplica las siete preguntas de la sección 9.
 3. Diagnóstico: serie no paralela (infinitivo, grupo nominal, oración con *que*). Reescritura: *El proyecto busca documentar las obras, analizar su recepción y difundir los resultados.*
 4. Diagnóstico: 25 palabras entre el sujeto *la hipótesis* y su verbo *se sostiene*; cuatro niveles de subordinación; la oración termina en un complemento secundario. Reescritura: *Los artistas recién egresados negocian con las galerías sin que ninguna institución pública regule las condiciones. Nuestra hipótesis es que esa ausencia explica su precariedad, y las entrevistas la sostienen.*
 
+**Serie F**
+
+1. Habla la bibliografía; reporta.
+2. Habla el material; reporta. Es una descripción comprobable.
+3. Habla quien escribe; analiza la oración 2.
+4. Habla quien escribe, dando lugar a otro; concede. Necesita una réplica después.
+5. Problema: tiene forma de descripción y es una interpretación. Habla quien escribe y afirma, pero se presenta como voz del material. Mejor separar: qué muestra la fotografía y qué se lee en ello.
+6. Problema: la voz es indeterminada. *Como es sabido* atribuye a todos una afirmación que es de quien escribe y que alguien podría discutir.
+7. Habla quien escribe; afirma. Pasa la prueba de la negación.
+8. Organiza; no forma parte del argumento.
+
 ## Obras de referencia
 
 La terminología y las recomendaciones normativas de esta unidad siguen las obras académicas; los manuales de escritura sirven para las secciones 8 y 9. Las fichas marcadas con enlace se comprobaron en línea; las demás se citan de memoria y conviene confirmar la edición antes de citarlas.
@@ -787,3 +923,8 @@ La terminología y las recomendaciones normativas de esta unidad siguen las obra
 
 - Estrella Montolío (dir.), [*Manual de escritura académica y profesional*](https://www.ub.edu/edap/?p=204), Ariel, 2014, 2 vols. El primer volumen trata las estrategias gramaticales; el segundo, las discursivas.
 - Daniel Cassany, *La cocina de la escritura*, Anagrama, 1995 ([ficha en bibliografía de la UCM](https://www.ucm.es/escrituraacademica/file/bibliografia-fundamental)). Sigue siendo la mejor introducción a la frase y el párrafo desde el punto de vista de quien escribe.
+
+**Función de las oraciones**
+
+- Carlos Zevallos Trigoso, *Bocetar antes de escribir*, PUCP, 2026. De su nivel 5 (la oración) proceden las dos preguntas y las cuatro funciones de la sección 10.
+- Gerald Graff y Cathy Birkenstein, *They Say / I Say*, W. W. Norton, 2006, citado en ese manual como fuente de la distinción entre lo que otros dicen y lo que dice quien escribe. Ficha sin comprobar aquí.

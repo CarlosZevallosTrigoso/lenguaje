@@ -182,7 +182,7 @@ Es el párrafo en que se trabaja con una cita, un dato o una observación. Tiene
 3. **Análisis:** qué muestra esa evidencia y cómo apoya la afirmación.
 4. **Vínculo:** qué consecuencia tiene para el argumento.
 
-El tercer movimiento es el que más se omite. Una cita no habla sola: después de ella, el párrafo tiene que decir qué hay que ver en ella. Un párrafo que termina en una cita le deja al autor citado la última palabra.
+Los cuatro movimientos corresponden a las funciones de la oración descritas en la unidad 1, sección 10: afirmar, reportar y analizar. El tercer movimiento es el que más se omite. Una cita no habla sola: después de ella, el párrafo tiene que decir qué hay que ver en ella. Un párrafo que termina en una cita le deja al autor citado la última palabra.
 
 *Los artistas perciben la galería menos como un intermediario que como una condición de existencia. «Si no estás en una galería, no eres artista, eres alguien que pinta», dice una entrevistada. La frase no habla de ventas: habla de reconocimiento, y lo sitúa en una institución comercial. Que la identidad profesional dependa de ese vínculo explica por qué muchos aceptan condiciones contractuales que saben desfavorables.*
 
