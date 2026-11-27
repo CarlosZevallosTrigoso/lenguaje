@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cohesión · Unidad 4 · Lenguaje</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body class="unidad">
+<div class="progreso"><span id="barra"></span></div>
+<header class="barra-sup">
+  <a class="marca" href="index.html">Lenguaje</a>
+  <span class="donde">Unidad 4 · Cohesión</span>
+  <button id="abrir-indice" aria-controls="indice" aria-expanded="false">Índice</button>
+</header>
+<div class="marco">
+  <nav id="indice" aria-label="Índice de la unidad"><p class="rotulo">En esta unidad</p><ol><li><a href="#1-cohesión-y-coherencia">1. Cohesión y coherencia</a><ol><li><a href="#una-sin-la-otra">Una sin la otra</a></li><li><a href="#los-mecanismos">Los mecanismos</a></li></ol></li><li><a href="#2-la-referencia">2. La referencia</a><ol><li><a href="#anáfora-catáfora-y-deixis">Anáfora, catáfora y deixis</a></li><li><a href="#los-recursos-de-la-referencia">Los recursos de la referencia</a></li><li><a href="#demostrativos">Demostrativos</a></li><li><a href="#errores-de-referencia">Errores de referencia</a></li><li><a href="#la-cadena-de-referencia">La cadena de referencia</a></li></ol></li><li><a href="#3-elipsis-y-sustitución">3. Elipsis y sustitución</a><ol><li><a href="#elipsis">Elipsis</a></li><li><a href="#sustitución">Sustitución</a></li></ol></li><li><a href="#4-cohesión-léxica">4. Cohesión léxica</a><ol><li><a href="#repetición">Repetición</a></li><li><a href="#sinónimos-e-hiperónimos">Sinónimos e hiperónimos</a></li><li><a href="#el-encapsulador">El encapsulador</a></li><li><a href="#campos-léxicos">Campos léxicos</a></li></ol></li><li><a href="#5-los-marcadores-del-discurso">5. Los marcadores del discurso</a><ol><li><a href="#clasificación">Clasificación</a></li><li><a href="#marcadores-y-conjunciones">Marcadores y conjunciones</a></li><li><a href="#qué-exige-un-marcador">Qué exige un marcador</a></li></ol></li><li><a href="#6-conectores-una-relación-varios-matices">6. Conectores: una relación, varios matices</a><ol><li><a href="#aditivos">Aditivos</a></li><li><a href="#contraargumentativos">Contraargumentativos</a></li><li><a href="#consecutivos">Consecutivos</a></li><li><a href="#causales-condicionales-y-concesivos">Causales, condicionales y concesivos</a></li></ol></li><li><a href="#7-estructuradores-reformuladores-y-operadores">7. Estructuradores, reformuladores y operadores</a><ol><li><a href="#ordenadores">Ordenadores</a></li><li><a href="#comentadores-y-digresores">Comentadores y digresores</a></li><li><a href="#reformuladores">Reformuladores</a></li><li><a href="#operadores-argumentativos">Operadores argumentativos</a></li><li><a href="#locuciones-que-se-construyen-mal">Locuciones que se construyen mal</a></li><li><a href="#los-marcadores-de-relleno">Los marcadores de relleno</a></li></ol></li><li><a href="#8-constancia-tiempos-persona-y-términos">8. Constancia: tiempos, persona y términos</a><ol><li><a href="#tiempos-verbales">Tiempos verbales</a></li><li><a href="#persona">Persona</a></li><li><a href="#términos">Términos</a></li></ol></li><li><a href="#9-diagnóstico-revisar-los-enlaces-de-un-borrador">9. Diagnóstico: revisar los enlaces de un borrador</a><ol><li><a href="#dos-defectos-opuestos">Dos defectos opuestos</a></li><li><a href="#primera-operación-seguir-las-cadenas">Primera operación: seguir las cadenas</a></li><li><a href="#segunda-operación-interrogar-a-los-conectores">Segunda operación: interrogar a los conectores</a></li><li><a href="#tercera-operación-comprobar-la-constancia">Tercera operación: comprobar la constancia</a></li><li><a href="#un-ejemplo-completo">Un ejemplo completo</a></li></ol></li><li><a href="#10-ejercicios">10. Ejercicios</a><ol><li><a href="#a-resolver-referencias">A. Resolver referencias</a></li><li><a href="#b-elegir-el-conector">B. Elegir el conector</a></li><li><a href="#c-detectar-conectores-falsos">C. Detectar conectores falsos</a></li><li><a href="#d-encapsular">D. Encapsular</a></li><li><a href="#e-diagnosticar-y-reescribir">E. Diagnosticar y reescribir</a></li></ol></li><li><a href="#obras-de-referencia">Obras de referencia</a></li></ol></nav>
+  <main>
+    <header class="portada-unidad">
+      <p class="rotulo">Unidad 4</p>
+      <h1>Cohesión</h1>
+      <p class="sub">Conectores y referencia</p>
+      <p class="resumen">La cohesión es el conjunto de marcas que enlazan una oración con otra y permiten leer un texto como un todo. Esta unidad describe sus mecanismos (referencia, elipsis, cohesión léxica y conectores), se detiene en los matices que distinguen a conectores que parecen sinónimos y propone un método para revisar los enlaces de un borrador.</p>
+    </header>
+    <article><section><h2 id="1-cohesión-y-coherencia">1. Cohesión y coherencia</h2>
+<p>La cohesión es la red de marcas lingüísticas que conectan las oraciones de un texto; la coherencia es que el texto tenga sentido como conjunto. La primera se ve en la superficie (pronombres, repeticiones, conectores); la segunda está en la organización de las ideas. Se necesitan las dos, y ninguna garantiza la otra.</p>
+<p>Los ejemplos de esta unidad, como los de las anteriores, están inventados para ilustrar. Sus datos y citas no deben tomarse como resultados de ninguna investigación.</p>
+<h3 id="una-sin-la-otra">Una sin la otra</h3>
+<p><strong>Cohesión sin coherencia.</strong> Cada oración se enlaza con la anterior, pero el conjunto no dice nada.</p>
+<p><em>La galería abrió en 1995. Ese año hubo elecciones. Las elecciones se celebran cada cinco años. Cinco son también las salas del museo, que cierra los lunes.</em></p>
+<p><strong>Coherencia sin cohesión.</strong> Las ideas forman un razonamiento, pero no hay ninguna marca que lo señale.</p>
+<p><em>El archivo se quemó en 1987. No hay registros anteriores. El estudio empieza en 1988.</em></p>
+<p>El segundo ejemplo se entiende porque es breve y la relación causal es evidente. En un texto largo y con relaciones menos obvias, el lector necesita que se le diga cómo se conecta cada cosa. La cohesión es, por eso, la cara visible de la coherencia: no la crea, pero la hace legible.</p>
+<h3 id="los-mecanismos">Los mecanismos</h3>
+<p>La descripción clásica es la de Halliday y Hasan (<em>Cohesion in English</em>, 1976), que distinguen cinco mecanismos: referencia, sustitución, elipsis, conjunción y cohesión léxica. Los cuatro primeros son gramaticales; el quinto depende del vocabulario. Adaptados al español, se pueden agrupar así.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Mecanismo</th>
+<th>Cómo enlaza</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Referencia</td>
+<td>una palabra remite a algo ya mencionado o que se mencionará</td>
+<td><em>La galería cerró. </em><em>Sus</em><em> artistas se dispersaron.</em></td>
+</tr>
+<tr>
+<td>Elipsis y sustitución</td>
+<td>se omite o se reemplaza lo que se recupera del contexto</td>
+<td><em>Unos firmaron; otros, no.</em></td>
+</tr>
+<tr>
+<td>Cohesión léxica</td>
+<td>se repite una palabra o se usa otra relacionada</td>
+<td><em>Las ferias... </em><em>Estos eventos</em><em>...</em></td>
+</tr>
+<tr>
+<td>Conexión</td>
+<td>un conector explicita la relación lógica</td>
+<td><em>El corpus es pequeño. </em><em>Sin embargo</em><em>, permite comparar.</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>A ellos se suman dos recursos que no son piezas léxicas sino propiedades del conjunto: el orden de la información dentro de cada oración (unidades 1 y 3) y la constancia de los tiempos verbales, la persona y los términos (sección 8).</p>
+</section><section><h2 id="2-la-referencia">2. La referencia</h2>
+<p>Hay referencia cuando una expresión no se interpreta por sí misma, sino por su relación con otra que está en el texto. Es el mecanismo de cohesión más frecuente y el que más errores produce, porque quien escribe siempre sabe a qué se refiere y el lector no.</p>
+<h3 id="anáfora-catáfora-y-deixis">Anáfora, catáfora y deixis</h3>
+<ul>
+<li><strong>Anáfora:</strong> la expresión remite a algo ya dicho. <em>Entrevistamos a doce galeristas. </em><em>Ellos</em><em> coincidieron en un punto.</em> Lo mencionado antes es el <strong>antecedente</strong>.</li>
+<li><strong>Catáfora:</strong> remite a algo que viene después. <em>El problema es </em><em>este</em><em>: no hay registros.</em></li>
+<li><strong>Deixis:</strong> remite a la situación de quien escribe, no al texto: <em>aquí</em>, <em>ahora</em>, <em>hoy</em>, <em>nosotros</em>. En un texto que se leerá en otro lugar y otro tiempo, conviene sustituir <em>actualmente</em> o <em>en los últimos años</em> por fechas.</li>
+</ul>
+<h3 id="los-recursos-de-la-referencia">Los recursos de la referencia</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>Ejemplo</th>
+<th>Observación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sujeto tácito</td>
+<td><em>Poole estudia los Andes. Propone...</em></td>
+<td>el más ligero; exige un solo candidato</td>
+</tr>
+<tr>
+<td>Pronombres personales</td>
+<td><em>él, ella, lo, la, les</em></td>
+<td>marcan contraste si aparecen como sujeto</td>
+</tr>
+<tr>
+<td>Demostrativos</td>
+<td><em>este, ese, aquel; esto, eso</em></td>
+<td>señalan con más fuerza que el pronombre</td>
+</tr>
+<tr>
+<td>Posesivos</td>
+<td><em>su, sus</em></td>
+<td>ambiguos con frecuencia</td>
+</tr>
+<tr>
+<td>Relativos</td>
+<td><em>que, el cual, cuyo</em></td>
+<td>dentro de la oración</td>
+</tr>
+<tr>
+<td>Artículo definido</td>
+<td><em>un museo... el museo</em></td>
+<td>lo ya presentado pasa de <em>un</em> a <em>el</em></td>
+</tr>
+<tr>
+<td>Adverbios</td>
+<td><em>allí, entonces, así</em></td>
+<td>remiten a lugar, tiempo o modo</td>
+</tr>
+<tr>
+<td>Grupo nominal</td>
+<td><em>esta institución, dicho proceso</em></td>
+<td>el más explícito (sección 4)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los recursos van de menos a más explícitos. La regla práctica es usar el más ligero que no deje dudas: cuanto más lejos está el antecedente, o cuantos más candidatos hay, más explícita debe ser la referencia.</p>
+<h3 id="demostrativos">Demostrativos</h3>
+<ul>
+<li><strong><em>Este</em> y <em>aquel</em> en contraste:</strong> <em>este</em> remite a lo mencionado en último lugar y <em>aquel</em> a lo mencionado primero. <em>Bourdieu y Becker estudian el arte como actividad social; </em><em>este</em><em> desde la cooperación, </em><em>aquel</em><em> desde la competencia.</em> Es correcto, pero obliga al lector a retroceder; repetir los nombres suele ser más claro.</li>
+<li><strong><em>Este último</em></strong> es la forma habitual de resolver dos candidatos: <em>El curador escribió al director, y este último no respondió.</em></li>
+<li><strong>Los neutros <em>esto<em>, </em>eso<em>, </em>ello<em>, </em>lo cual</em></strong> remiten a una idea o a una oración entera, no a un nombre. Son útiles y peligrosos: <em>esto</em> puede remitir a la oración anterior, al párrafo o a nada en particular.</li>
+</ul>
+<h3 id="errores-de-referencia">Errores de referencia</h3>
+<p><strong>Antecedente ambiguo.</strong> Hay dos candidatos posibles.</p>
+<ul>
+<li><em>El galerista le dijo al artista que </em><em>su</em><em> obra no se vendería.</em> ¿La obra de quién?</li>
+<li><em>Bourdieu critica a Kant porque ignora las condiciones sociales del gusto.</em> ¿Quién ignora?</li>
+</ul>
+<p>Se resuelve repitiendo el nombre, cambiando la construcción (<em>por ignorar</em>) o usando <em>este</em>.</p>
+<p><strong>Antecedente lejano.</strong> El pronombre aparece tres oraciones después del nombre, con otros nombres en medio. El lector toma el más cercano.</p>
+<p><strong>Antecedente inexistente.</strong> El pronombre remite a algo que quien escribe tenía en mente pero no escribió.</p>
+<ul>
+<li><em>En el museo no aceptaron la donación. </em><em>Ellos</em><em> dijeron que no había espacio.</em> <em>Ellos</em> no tiene antecedente: <em>el museo</em> es singular e inanimado. Mejor: <em>Los responsables dijeron...</em></li>
+<li><em>La precariedad laboral es frecuente. </em><em>Esto</em><em> se ve en las entrevistas.</em> Aceptable. Pero en <em>Los artistas trabajan sin contrato, las galerías no pagan a tiempo y no existe un gremio. </em><em>Esto</em><em> explica la migración</em>, <em>esto</em> puede ser cualquiera de las tres cosas o su suma. Mejor: <em><strong>Esta desprotección</strong> explica la migración.</em></li>
+</ul>
+<p><strong>Discordancia.</strong> El pronombre no coincide en género o número con su antecedente: <em>La mayoría de las galerías cerraron; </em><em>ellos</em><em> no resistieron la crisis.</em></p>
+<p><strong>Falsos pronombres.</strong> <em>El mismo</em> y <em>dicho</em> se usan para evitar la repetición con un aire formal que no añade precisión.</p>
+<ul>
+<li><em>Revisamos el contrato y las cláusulas </em><em>del mismo</em><em>.</em> Mejor: <em>y sus cláusulas</em>.</li>
+<li><strong><em>Dicho</em>* artista expuso en </strong>dicha*<em> galería.</em> <em>Dicho</em> es correcto como referencia, pero repetido da un tono de expediente. Mejor: <em>El artista expuso allí</em>, o <em>Ese artista</em>.</li>
+</ul>
+<h3 id="la-cadena-de-referencia">La cadena de referencia</h3>
+<p>Cada entidad importante de un texto genera una cadena: todas las expresiones que la nombran sucesivamente. <em>Deborah Poole... Poole... la autora... (sujeto tácito)... su propuesta... ella</em>.</p>
+<p>Dos reglas de buena cadena: que no se cruce con otra sin marcas claras, y que no cambie de nombre sin motivo. Si en un párrafo aparecen <em>las galerías</em>, <em>los espacios comerciales</em>, <em>estas instituciones</em> y <em>los intermediarios</em>, el lector tiene derecho a preguntarse si son cuatro cosas.</p>
+</section><section><h2 id="3-elipsis-y-sustitución">3. Elipsis y sustitución</h2>
+<p>La elipsis omite un elemento que el lector recupera del contexto; la sustitución lo reemplaza por una palabra de significado muy general. Las dos enlazan porque obligan a volver sobre lo anterior para completar el sentido.</p>
+<h3 id="elipsis">Elipsis</h3>
+<ul>
+<li><strong>Del sujeto:</strong> es el sujeto tácito, lo normal en español. <em>La galería abrió en 1995 y cerró en 2020.</em></li>
+<li><strong>Del nombre:</strong> <em>Las ferias locales y las internacionales</em>; <em>El primer capítulo y el segundo</em>.</li>
+<li><strong>Del verbo:</strong> se marca con coma. <em>Unos prefieren el archivo; otros, la entrevista.</em></li>
+<li><strong>De la oración:</strong> <em>¿Se publicó el catálogo? No lo sabemos</em> (si se publicó).</li>
+</ul>
+<p>La elipsis hace la prosa ágil y evita repeticiones mecánicas. Su límite es la ambigüedad: lo omitido debe poder recuperarse de una sola manera.</p>
+<h3 id="sustitución">Sustitución</h3>
+<p>El español tiene pocas palabras especializadas en sustituir, pero las usa mucho.</p>
+<ul>
+<li><strong><em>Hacerlo</em></strong> sustituye a un predicado: <em>Prometió publicar los datos y </em><em>lo hizo</em><em>.</em></li>
+<li><strong><em>Lo</em></strong> neutro sustituye a un atributo o a una oración: <em>Parecía un circuito cerrado, y </em><em>lo</em><em> era</em>; <em>Nadie </em><em>lo</em><em> había notado.</em></li>
+<li><strong><em>Así</em></strong>, <strong><em>tal</em></strong>, <strong><em>igual</em></strong>, <strong><em>lo mismo</em></strong>: <em>El museo se negó. </em><em>Lo mismo</em><em> hizo la galería.</em></li>
+<li><strong>Palabras comodín:</strong> <em>cosa</em>, <em>tema</em>, <em>aspecto</em>, <em>asunto</em>, <em>cuestión</em>, <em>problemática</em>, <em>hecho</em>, <em>elemento</em>, <em>factor</em>. Sustituyen a cualquier nombre y por eso casi no informan.</li>
+</ul>
+<p>Las palabras comodín merecen vigilancia. <em>Este aspecto es importante</em>, <em>esta cuestión resulta clave</em> y <em>la problemática del arte</em> se escriben sin pensar y se pueden casi siempre reemplazar por el nombre preciso: <em>esta diferencia de precios</em>, <em>la falta de registros</em>.</p>
+</section><section><h2 id="4-cohesión-léxica">4. Cohesión léxica</h2>
+<p>La cohesión léxica enlaza por medio del vocabulario: una palabra retoma a otra porque es la misma, porque significa algo parecido o porque pertenece al mismo campo. Es el mecanismo que da a un texto su continuidad temática.</p>
+<h3 id="repetición">Repetición</h3>
+<p>Repetir una palabra es el enlace más claro que existe. La escuela enseña a evitarlo, y de ahí viene uno de los vicios más dañinos de la prosa académica: la <strong>variación elegante</strong>, que cambia de palabra solo por no repetir.</p>
+<p>En un texto literario, alternar <em>casa</em>, <em>vivienda</em>, <em>hogar</em> y <em>morada</em> puede ser un recurso. En un texto académico, los términos son instrumentos: si un párrafo usa <em>campo</em>, <em>ámbito</em>, <em>esfera</em> y <em>espacio</em> para lo mismo, el lector formado en Bourdieu se preguntará si <em>campo</em> se está usando en sentido técnico y los demás no.</p>
+<p>La regla: <strong>los términos técnicos se repiten; las palabras comunes se pueden variar.</strong> Un concepto que se ha definido conserva su nombre hasta el final.</p>
+<p>Lo que sí conviene evitar es la repetición sin función: la misma palabra común tres veces en dos líneas, o la rima involuntaria (<em>la realización de la investigación sobre la circulación</em>).</p>
+<h3 id="sinónimos-e-hiperónimos">Sinónimos e hiperónimos</h3>
+<ul>
+<li><strong>Sinónimo:</strong> otra palabra de significado equivalente en ese contexto. <em>La muestra... la exposición.</em></li>
+<li><strong>Hiperónimo:</strong> una palabra de significado más general que incluye a la anterior. <em>Las galerías... estas instituciones</em>; <em>el óleo... la obra... la pieza</em>.</li>
+</ul>
+<p>El hiperónimo es el recurso más útil para retomar sin repetir, porque no finge ser otro término: nombra la clase a la que pertenece lo mencionado. Su dirección normal es de lo específico a lo general; al revés (<em>una institución... la galería</em>) desconcierta, salvo que se quiera precisar.</p>
+<h3 id="el-encapsulador">El encapsulador</h3>
+<p>Es un grupo nominal, casi siempre con demostrativo, que resume en un nombre una oración o un tramo entero del texto y lo convierte en tema de lo que sigue.</p>
+<p><em>Los artistas trabajan sin contrato, las galerías pagan con retraso y no existe un gremio que los represente. </em><em>Esta desprotección</em><em> explica que muchos abandonen la práctica antes de los treinta años.</em></p>
+<p>El encapsulador hace tres cosas a la vez: enlaza, condensa y, casi siempre, interpreta. Elegir el nombre es tomar posición.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Lo dicho</th>
+<th>Encapsulador neutro</th>
+<th>Encapsulador valorativo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>El museo no adquirió la obra.</em></td>
+<td><em>esta decisión</em></td>
+<td><em>esta omisión</em>, <em>este descuido</em></td>
+</tr>
+<tr>
+<td><em>García sostiene que no hay mercado.</em></td>
+<td><em>esta afirmación</em>, <em>esta tesis</em></td>
+<td><em>esta simplificación</em>, <em>este hallazgo</em></td>
+</tr>
+<tr>
+<td><em>Las ventas aumentaron un 20 %.</em></td>
+<td><em>este aumento</em></td>
+<td><em>este auge</em>, <em>esta burbuja</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>Dos consecuencias prácticas. La primera: el encapsulador es la mejor solución para el <em>esto</em> sin referente claro, porque obliga a decir qué es <em>esto</em>. La segunda: hay que elegirlo con conciencia de lo que afirma. <em>Este fenómeno</em> y <em>esta situación</em> no afirman nada y por eso abundan; <em>esta contradicción</em> compromete, y por eso hace avanzar el argumento.</p>
+<h3 id="campos-léxicos">Campos léxicos</h3>
+<p>Un texto sobre el mercado del arte usará <em>precio</em>, <em>venta</em>, <em>coleccionista</em>, <em>comisión</em>, <em>subasta</em>. Esas palabras no remiten unas a otras, pero juntas mantienen al lector en el mismo terreno. Cuando en mitad de un párrafo aparece una palabra de otro campo, el lector percibe un cambio de tema aunque nada lo anuncie.</p>
+</section><section><h2 id="5-los-marcadores-del-discurso">5. Los marcadores del discurso</h2>
+<p>Los marcadores del discurso son palabras y locuciones invariables que no cumplen una función dentro de la oración y cuyo papel es guiar la interpretación: le dicen al lector qué hacer con lo que sigue respecto de lo anterior. <em>Sin embargo</em> no añade información sobre el mundo; da una instrucción de lectura.</p>
+<h3 id="clasificación">Clasificación</h3>
+<p>La clasificación de referencia en español es la de María Antonia Martín Zorraquino y José Portolés (1999), que distingue cinco grupos. El último pertenece a la conversación y no interesa aquí.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Subtipos</th>
+<th>Función</th>
+<th>Ejemplos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Estructuradores de la información</td>
+<td>comentadores, ordenadores, digresores</td>
+<td>organizan el texto en partes</td>
+<td><em>pues bien</em>; <em>en primer lugar</em>, <em>por un lado</em>; <em>por cierto</em></td>
+</tr>
+<tr>
+<td>Conectores</td>
+<td>aditivos, consecutivos, contraargumentativos</td>
+<td>vinculan dos miembros y dicen cómo</td>
+<td><em>además</em>; <em>por tanto</em>; <em>sin embargo</em></td>
+</tr>
+<tr>
+<td>Reformuladores</td>
+<td>explicativos, de rectificación, de distanciamiento, recapitulativos</td>
+<td>presentan lo que sigue como una nueva formulación</td>
+<td><em>es decir</em>; <em>mejor dicho</em>; <em>en cualquier caso</em>; <em>en suma</em></td>
+</tr>
+<tr>
+<td>Operadores argumentativos</td>
+<td>de refuerzo, de concreción</td>
+<td>condicionan el valor argumentativo de un solo miembro</td>
+<td><em>en realidad</em>, <em>de hecho</em>; <em>por ejemplo</em></td>
+</tr>
+<tr>
+<td>Marcadores conversacionales</td>
+<td></td>
+<td>regulan la interacción oral</td>
+<td><em>claro</em>, <em>bueno</em>, <em>oye</em></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="marcadores-y-conjunciones">Marcadores y conjunciones</h3>
+<p>Conviene no confundirlos, porque se puntúan distinto (unidad 2).</p>
+<ul>
+<li>Las <strong>conjunciones</strong> (<em>pero</em>, <em>aunque</em>, <em>porque</em>, <em>así que</em>, <em>de modo que</em>) forman parte de la sintaxis: unen oraciones, ocupan un lugar fijo al inicio de la suya y no van seguidas de coma.</li>
+<li>Los <strong>marcadores</strong> (<em>sin embargo</em>, <em>por lo tanto</em>, <em>además</em>, <em>en cambio</em>) no unen sintácticamente: tienen movilidad dentro de la oración y van aislados por comas.</li>
+</ul>
+<p><em>El corpus es pequeño, </em><em>pero</em><em> permite comparar.</em> / <em>El corpus es pequeño; </em><em>sin embargo</em><em>, permite comparar.</em> / <em>El corpus es pequeño; permite, </em><em>sin embargo</em><em>, comparar.</em></p>
+<p>La movilidad es un recurso de estilo. Un conector al inicio de la oración anuncia la relación antes de que el lector lea nada; en segunda posición deja que el tema aparezca primero y el giro llegue después.</p>
+<h3 id="qué-exige-un-marcador">Qué exige un marcador</h3>
+<p>Usar un marcador es afirmar que entre dos partes del texto hay una relación determinada. Si la relación no existe, el marcador es falso, y el lector lo nota aunque no sepa nombrar el problema.</p>
+<p><em>Los artistas jóvenes no se han beneficiado del crecimiento, pero siguen dependiendo de espacios independientes.</em></p>
+<p><em>Pero</em> promete una oposición entre las dos partes, y no la hay: que sigan dependiendo de espacios independientes es una consecuencia o una confirmación de que no se beneficiaron. La relación real pide <em>y</em> o <em>por eso</em>.</p>
+</section><section><h2 id="6-conectores-una-relación-varios-matices">6. Conectores: una relación, varios matices</h2>
+<p>Los conectores de un mismo grupo no son intercambiables. Cada uno da una instrucción ligeramente distinta, y elegir bien entre ellos es una de las diferencias más visibles entre una prosa precisa y una aproximada.</p>
+<h3 id="aditivos">Aditivos</h3>
+<p>Suman un miembro a otro que apunta en la misma dirección.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Conector</th>
+<th>Matiz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>además</em></td>
+<td>añade un argumento más, a menudo de mayor peso</td>
+</tr>
+<tr>
+<td><em>asimismo</em>, <em>igualmente</em>, <em>del mismo modo</em></td>
+<td>añaden algo del mismo rango, sin gradación; propios de la lengua escrita</td>
+</tr>
+<tr>
+<td><em>incluso</em>, <em>es más</em></td>
+<td>lo añadido es más fuerte que lo anterior y lo supera</td>
+</tr>
+<tr>
+<td><em>por otra parte</em>, <em>por lo demás</em></td>
+<td>añaden un aspecto distinto del mismo asunto</td>
+</tr>
+<tr>
+<td><em>encima</em>, <em>para colmo</em></td>
+<td>coloquiales; lo añadido se valora como excesivo</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Las galerías financian la producción. </em><em>Además</em><em>, conservan las obras que no se venden.</em> Los dos datos sostienen la misma conclusión (las galerías hacen de museo), y el segundo la refuerza.</p>
+<p>Un detalle ortográfico: <em>asimismo</em> es el conector (‘también’); <em>así mismo</em> equivale a <em>de ese mismo modo</em>; <em>a sí mismo</em> es preposición, pronombre reflexivo y adjetivo (<em>se cita a sí mismo</em>).</p>
+<h3 id="contraargumentativos">Contraargumentativos</h3>
+<p>Presentan el segundo miembro como algo que limita, contradice o contrasta con el primero. Es el grupo con más matices.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Conector</th>
+<th>Qué hace</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>sin embargo</em>, <em>no obstante</em></td>
+<td>el segundo miembro cancela una conclusión que podía sacarse del primero</td>
+<td><em>El corpus es pequeño. Sin embargo, permite comparar.</em></td>
+</tr>
+<tr>
+<td><em>con todo</em>, <em>aun así</em></td>
+<td>igual, pero subrayando que el primer miembro era un obstáculo de peso</td>
+<td><em>No hay archivo ni prensa. Aun así, la muestra puede reconstruirse.</em></td>
+</tr>
+<tr>
+<td><em>ahora bien</em></td>
+<td>acepta lo anterior e introduce una consideración que lo limita</td>
+<td><em>El modelo explica el caso de Lima. Ahora bien, no se aplica a ciudades sin ferias.</em></td>
+</tr>
+<tr>
+<td><em>en cambio</em></td>
+<td>contrasta dos elementos distintos respecto de un mismo aspecto</td>
+<td><em>Las galerías venden todo el año. Las ferias, en cambio, concentran las ventas en una semana.</em></td>
+</tr>
+<tr>
+<td><em>por el contrario</em></td>
+<td>opone dos afirmaciones contrarias; suele seguir a una negación</td>
+<td><em>El mercado no se contrajo. Por el contrario, duplicó su volumen.</em></td>
+</tr>
+<tr>
+<td><em>antes bien</em></td>
+<td>tras una negación, sustituye lo negado por lo correcto; muy formal</td>
+<td><em>No rechazó la propuesta; antes bien, la amplió.</em></td>
+</tr>
+<tr>
+<td><em>eso sí</em></td>
+<td>concede un punto que atenúa lo anterior</td>
+<td><em>La muestra fue un fracaso de público. Eso sí, la crítica la elogió.</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>La confusión más frecuente es usar <em>en cambio</em> o <em>por el contrario</em> donde corresponde <em>sin embargo</em>. La prueba: <em>en cambio</em> necesita dos temas distintos (galerías y ferias); <em>por el contrario</em> necesita dos afirmaciones incompatibles; <em>sin embargo</em> solo necesita una expectativa que no se cumple.</p>
+<ul>
+<li>Incorrecto: <em>El corpus es pequeño. </em><em>Por el contrario</em><em>, permite comparar.</em> Ser pequeño y permitir comparar no son contrarios.</li>
+<li>Incorrecto: <em>El corpus es pequeño. </em><em>En cambio</em><em>, permite comparar.</em> No hay dos elementos contrastados.</li>
+</ul>
+<h3 id="consecutivos">Consecutivos</h3>
+<p>Presentan el segundo miembro como consecuencia o conclusión del primero.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Conector</th>
+<th>Matiz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>por (lo) tanto</em>, <em>por consiguiente</em>, <em>en consecuencia</em></td>
+<td>la consecuencia se sigue de un razonamiento; son los más neutros en la escritura</td>
+</tr>
+<tr>
+<td><em>por eso</em>, <em>por ello</em>, <em>por esa razón</em></td>
+<td>remiten a lo anterior como causa; consecuencia de hechos más que de razonamientos</td>
+</tr>
+<tr>
+<td><em>así pues</em>, <em>así</em></td>
+<td>la consecuencia es una conclusión de lo expuesto</td>
+</tr>
+<tr>
+<td><em>de ahí que</em></td>
+<td>exige subjuntivo: <em>de ahí que el estudio empiece en 1988</em></td>
+</tr>
+<tr>
+<td><em>entonces</em></td>
+<td>propio de la oralidad; en un texto escrito conviene sustituirlo</td>
+</tr>
+<tr>
+<td><em>por ende</em></td>
+<td>muy formal</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dos precauciones. La primera: una consecuencia tiene que seguirse realmente de lo anterior. <em>Por lo tanto</em> al inicio de una oración que no se deduce de nada es una de las marcas más claras de un argumento aparente. La segunda: <em>por eso</em> y <em>por lo tanto</em> no son equivalentes. <em>Llovía; por eso se suspendió la inauguración</em> expone una causa. <em>El archivo se quemó en 1987; por lo tanto, los registros anteriores no pueden ser originales</em> expone una deducción.</p>
+<h3 id="causales-condicionales-y-concesivos">Causales, condicionales y concesivos</h3>
+<p>Estas relaciones se expresan sobre todo con conjunciones subordinantes, que la unidad 1 trató en detalle. Conviene recordar aquí lo que importa para la cohesión.</p>
+<ul>
+<li><strong><em>Porque</em></strong> presenta la causa como información nueva; <strong><em>ya que</em></strong>, <strong><em>puesto que</em></strong> y <strong><em>dado que</em></strong>, como algo que el lector ya conoce o acepta.</li>
+<li><strong>Las concesivas</strong> (<em>aunque</em>, <em>si bien</em>, <em>a pesar de que</em>) y los contraargumentativos (<em>sin embargo</em>) expresan la misma relación con distinta jerarquía. <em>Aunque el corpus es pequeño, permite comparar</em> subordina la objeción; <em>El corpus es pequeño. Sin embargo, permite comparar</em> le concede una oración entera antes de responderla.</li>
+<li><strong>Locuciones causales:</strong> <em>debido a</em>, <em>a causa de</em>, <em>gracias a</em> (causa favorable), <em>por culpa de</em> (causa desfavorable). <em>Debido a que</em> introduce oración; <em>debido a</em> introduce un nombre.</li>
+</ul>
+</section><section><h2 id="7-estructuradores-reformuladores-y-operadores">7. Estructuradores, reformuladores y operadores</h2>
+<p>Estos tres grupos no relacionan ideas por su contenido lógico, sino que organizan el texto, lo reformulan o gradúan la fuerza de una afirmación. Son los marcadores que más se usan por inercia.</p>
+<h3 id="ordenadores">Ordenadores</h3>
+<p>Dividen el texto en partes y le dicen al lector en cuál está.</p>
+<ul>
+<li><strong>De apertura:</strong> <em>en primer lugar</em>, <em>por un lado</em>, <em>por una parte</em>, <em>para empezar</em>.</li>
+<li><strong>De continuación:</strong> <em>en segundo lugar</em>, <em>por otro lado</em>, <em>por otra parte</em>, <em>a continuación</em>, <em>luego</em>.</li>
+<li><strong>De cierre:</strong> <em>por último</em>, <em>finalmente</em>, <em>en último lugar</em>.</li>
+</ul>
+<p>Tres reglas.</p>
+<ul>
+<li>Las series tienen que completarse: <em>en primer lugar</em> promete al menos un <em>en segundo lugar</em>.</li>
+<li><em>Por un lado... por otro (lado)</em> presenta dos aspectos de un mismo asunto. Usar <em>por otro lado</em> sin un <em>por un lado</em> previo, como simple forma de añadir, es uno de los usos de relleno más comunes.</li>
+<li>No se mezclan series: <em>en primer lugar... por otro lado... finalmente</em>.</li>
+</ul>
+<h3 id="comentadores-y-digresores">Comentadores y digresores</h3>
+<p><em>Pues bien</em> presenta lo que sigue como un comentario nuevo sobre algo que se acaba de exponer; sirve para pasar de la presentación de un asunto a lo que se quiere decir de él. <em>Por cierto</em> y <em>a propósito</em> introducen una digresión, y en un texto académico casi siempre indican que lo que sigue debería ir en nota o desaparecer.</p>
+<h3 id="reformuladores">Reformuladores</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Marcadores</th>
+<th>Instrucción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explicativos</td>
+<td><em>es decir</em>, <em>esto es</em>, <em>o sea</em>, <em>en otras palabras</em>, <em>a saber</em></td>
+<td>lo que sigue dice lo mismo de forma más clara</td>
+</tr>
+<tr>
+<td>De rectificación</td>
+<td><em>mejor dicho</em>, <em>más bien</em>, <em>más exactamente</em></td>
+<td>lo que sigue corrige lo anterior</td>
+</tr>
+<tr>
+<td>De distanciamiento</td>
+<td><em>en cualquier caso</em>, <em>de todos modos</em>, <em>en todo caso</em></td>
+<td>lo anterior pierde relevancia; lo que importa es lo que sigue</td>
+</tr>
+<tr>
+<td>Recapitulativos</td>
+<td><em>en suma</em>, <em>en resumen</em>, <em>en conclusión</em>, <em>en definitiva</em>, <em>al fin y al cabo</em></td>
+<td>lo que sigue condensa lo anterior</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong><em>Es decir</em></strong> exige equivalencia. Lo que sigue debe ser una reformulación de lo anterior, no una idea nueva ni una consecuencia. <em>La galería cerró, es decir, los artistas se quedaron sin espacio</em> usa <em>es decir</em> donde corresponde <em>por lo tanto</em>.</li>
+<li><strong><em>O sea</em></strong> es coloquial. <strong><em>A saber</em></strong> introduce el detalle de algo que se acaba de anunciar: <em>tres instituciones, a saber: galerías, ferias y espacios independientes</em>.</li>
+<li><strong>Un texto con muchos <em>es decir</em></strong> suele ser un texto que dice las cosas dos veces. Si la segunda formulación es mejor, sobra la primera.</li>
+<li><strong>Los recapitulativos</strong> prometen una síntesis. <em>En definitiva</em> y <em>en conclusión</em> seguidos de una idea que no se había expuesto engañan al lector.</li>
+</ul>
+<h3 id="operadores-argumentativos">Operadores argumentativos</h3>
+<p>Actúan sobre una sola afirmación, graduando su fuerza o su alcance.</p>
+<ul>
+<li><strong><em>De hecho</em></strong>: presenta un hecho que confirma o refuerza lo anterior. No es adversativo. <em>El mercado creció. De hecho, se duplicó.</em></li>
+<li><strong><em>En realidad</em></strong>: opone lo que sigue a una apariencia o una creencia. <em>Parecía un circuito abierto. En realidad, vendían siempre los mismos.</em></li>
+<li><strong><em>En efecto</em></strong>: confirma algo que se ha dicho o anunciado. <em>Se esperaba una caída de las ventas. En efecto, cayeron un tercio.</em></li>
+<li><strong><em>En el fondo</em></strong>: presenta lo que sigue como lo esencial, por debajo de lo aparente.</li>
+<li><strong><em>Por ejemplo</em></strong>, <strong><em>en concreto</em></strong>, <strong><em>en particular</em></strong>: presentan lo que sigue como un caso de lo anterior.</li>
+</ul>
+<p><em>De hecho</em> y <em>en realidad</em> se confunden a menudo: el primero continúa en la misma dirección, el segundo corrige.</p>
+<h3 id="locuciones-que-se-construyen-mal">Locuciones que se construyen mal</h3>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Forma dudosa</th>
+<th>Forma preferible</th>
+<th>Nota</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>en relación a</em></td>
+<td><em>en relación con</em>, <em>con relación a</em></td>
+<td>cruce de las dos</td>
+</tr>
+<tr>
+<td><em>en base a</em></td>
+<td><em>con base en</em>, <em>a partir de</em>, <em>según</em></td>
+<td></td>
+</tr>
+<tr>
+<td><em>de acuerdo a</em></td>
+<td><em>de acuerdo con</em></td>
+<td>con cosas se usa en América; con personas, siempre <em>con</em></td>
+</tr>
+<tr>
+<td><em>bajo mi punto de vista</em></td>
+<td><em>desde mi punto de vista</em></td>
+<td></td>
+</tr>
+<tr>
+<td><em>a nivel de</em></td>
+<td><em>en</em>, <em>en cuanto a</em></td>
+<td>correcto solo si hay niveles: <em>a nivel del mar</em></td>
+</tr>
+<tr>
+<td><em>es por ello que</em></td>
+<td><em>por ello</em></td>
+<td>galicismo (unidad 1, sección 8)</td>
+</tr>
+<tr>
+<td><em>en tanto que</em> (causal)</td>
+<td><em>en tanto</em>, <em>porque</em></td>
+<td><em>en tanto que</em> significa ‘mientras’ o ‘como’</td>
+</tr>
+<tr>
+<td><em>respecto a</em>, <em>respecto de</em>, <em>con respecto a</em></td>
+<td>las tres son correctas</td>
+<td>no <em>con respecto de</em></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="los-marcadores-de-relleno">Los marcadores de relleno</h3>
+<p>Hay expresiones que ocupan el lugar de un conector sin dar ninguna instrucción: <em>en ese sentido</em>, <em>cabe señalar que</em>, <em>es importante mencionar que</em>, <em>hay que tener en cuenta que</em>, <em>resulta interesante observar que</em>, <em>como es sabido</em>.</p>
+<p><em>En ese sentido</em> es el caso más extendido. Significa algo cuando hay un sentido identificable al que remitir (<em>Becker habla de cooperación; en ese sentido, el galerista es un colaborador más</em>). Usado como comodín al inicio de cualquier oración, no dice nada. La prueba para todos ellos es la supresión: si se quitan y el texto queda igual, sobraban.</p>
+</section><section><h2 id="8-constancia-tiempos-persona-y-términos">8. Constancia: tiempos, persona y términos</h2>
+<p>Un texto cohesionado mantiene estables las decisiones que tomó al empezar. Los cambios de tiempo verbal, de persona o de terminología que no responden a un motivo se leen como cambios de tema o de voz.</p>
+<h3 id="tiempos-verbales">Tiempos verbales</h3>
+<p>La escritura académica en español usa por convención varios tiempos, cada uno para una cosa.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Tiempo</th>
+<th>Uso</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presente</td>
+<td>lo que dicen los textos y los autores; afirmaciones generales; lo que hace el propio texto</td>
+<td><em>Bourdieu sostiene</em>; <em>El campo es un espacio de posiciones</em>; <em>Este artículo examina</em></td>
+</tr>
+<tr>
+<td>Pretérito perfecto simple</td>
+<td>lo que se hizo en la investigación; hechos históricos</td>
+<td><em>Entrevistamos a doce galeristas</em>; <em>La galería abrió en 1995</em></td>
+</tr>
+<tr>
+<td>Pretérito imperfecto</td>
+<td>situaciones y estados del pasado</td>
+<td><em>Las galerías no llevaban registro</em></td>
+</tr>
+<tr>
+<td>Pretérito perfecto compuesto</td>
+<td>lo que se ha hecho hasta ahora y sigue vigente</td>
+<td><em>La bibliografía ha prestado poca atención</em></td>
+</tr>
+<tr>
+<td>Futuro</td>
+<td>lo que hará el texto más adelante</td>
+<td><em>Como se verá en la sección 3</em></td>
+</tr>
+<tr>
+<td>Condicional</td>
+<td>hipótesis y atenuación</td>
+<td><em>Esto explicaría la caída</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>El error típico es el vaivén sin motivo: <em>Bourdieu sostuvo que el campo es autónomo. Afirma también que... Según planteaba...</em> Los tres verbos refieren lo mismo (lo que dice un texto) y deben ir en el mismo tiempo.</p>
+<p>En la narración de hechos históricos se puede elegir entre el pasado y el presente histórico (<em>En 1995 abre la primera galería</em>). Las dos opciones son válidas; lo que no cabe es alternarlas dentro de un mismo pasaje.</p>
+<h3 id="persona">Persona</h3>
+<p>Hay tres maneras de referirse a quien escribe, y cada disciplina y cada revista tiene sus preferencias.</p>
+<ul>
+<li><strong>Primera del plural</strong> (<em>analizamos</em>, <em>sostenemos</em>): la más habitual en ciencias sociales y humanidades en español, incluso con un solo autor.</li>
+<li><strong>Primera del singular</strong> (<em>analizo</em>, <em>sostengo</em>): cada vez más aceptada; asume la autoría sin rodeos.</li>
+<li><strong>Impersonal</strong> (<em>se analiza</em>, <em>se sostiene</em>): tradicional; borra al agente, lo que a veces oculta quién afirma qué.</li>
+</ul>
+<p>Las tres son correctas. El problema es mezclarlas: <em>En este trabajo analizo... Se realizaron doce entrevistas... Consideramos que...</em> Una vez elegida la persona, se mantiene. La única alternancia natural es entre la primera persona, para lo que hace quien escribe, y la pasiva refleja, para procedimientos donde el agente no importa.</p>
+<p>Hay además un <em>nosotros</em> distinto, el inclusivo, que abarca a quien escribe y a quien lee (<em>Veamos un ejemplo</em>; <em>Como hemos visto</em>). Convive sin problema con cualquiera de las tres opciones.</p>
+<h3 id="términos">Términos</h3>
+<p>Es la regla de la sección 4, vista ahora a escala del texto: un concepto, un nombre. Las decisiones se toman al principio y se respetan.</p>
+<ul>
+<li>Si se elige <em>arte contemporáneo</em>, no alterna con <em>arte actual</em> ni <em>arte de hoy</em>, salvo que se distingan.</li>
+<li>Si se introduce una sigla, se desarrolla la primera vez y después se usa siempre la sigla.</li>
+<li>Si se traduce un término (<em>visual economy</em> como <em>economía visual</em>), la traducción no cambia.</li>
+<li>Las grafías de nombres propios y las formas de citar a un autor (<em>Bourdieu</em>, no a ratos <em>Pierre Bourdieu</em> y a ratos <em>el sociólogo francés</em>) se mantienen.</li>
+</ul>
+</section><section><h2 id="9-diagnóstico-revisar-los-enlaces-de-un-borrador">9. Diagnóstico: revisar los enlaces de un borrador</h2>
+<p>La cohesión de un texto falla por defecto o por exceso, y los dos casos se revisan con las mismas tres operaciones: seguir las cadenas de referencia, interrogar a cada conector y comprobar la constancia.</p>
+<h3 id="dos-defectos-opuestos">Dos defectos opuestos</h3>
+<p><strong>Subconexión.</strong> Las oraciones se suceden sin marcas. El lector tiene que adivinar si lo que lee es una causa, un ejemplo o una objeción.</p>
+<p><em>El mercado local es pequeño. Los precios son altos. Los coleccionistas son pocos. Las galerías sobreviven.</em></p>
+<p><strong>Sobreconexión.</strong> Cada oración lleva un conector, a menudo de relleno o mal elegido. La prosa suena a argumento, pero las relaciones que anuncia no existen.</p>
+<p><em>En primer lugar, cabe señalar que el mercado local es pequeño. Asimismo, los precios son altos. En ese sentido, los coleccionistas son pocos. Por lo tanto, las galerías sobreviven. En definitiva, es un tema complejo.</em></p>
+<p>Versión equilibrada: <em>El mercado local es pequeño y los coleccionistas son pocos. Los precios, sin embargo, son altos, y eso permite que las galerías sobrevivan con un número reducido de ventas.</em></p>
+<p>La versión equilibrada tiene un solo conector. Lo demás lo hacen la coordinación, un encapsulador (<em>eso</em>) y el orden de las oraciones.</p>
+<h3 id="primera-operación-seguir-las-cadenas">Primera operación: seguir las cadenas</h3>
+<p>Se marcan todos los pronombres, demostrativos, posesivos y sujetos tácitos de un párrafo, y para cada uno se traza una línea hasta su antecedente.</p>
+<ul>
+<li>Si la línea no llega a ninguna parte, falta el antecedente.</li>
+<li>Si puede llegar a dos sitios, hay ambigüedad.</li>
+<li>Si cruza varias oraciones, conviene repetir el nombre.</li>
+<li>Si es un <em>esto</em> o un <em>ello</em>, se intenta sustituir por un encapsulador.</li>
+</ul>
+<h3 id="segunda-operación-interrogar-a-los-conectores">Segunda operación: interrogar a los conectores</h3>
+<p>Se subrayan todos los marcadores y, para cada uno, se hacen tres preguntas.</p>
+<ol>
+<li><strong>¿Qué relación promete?</strong> Suma, oposición, consecuencia, reformulación.</li>
+<li><strong>¿Existe esa relación entre lo que une?</strong> Si no existe, se cambia o se suprime.</li>
+<li><strong>¿Se entendería sin él?</strong> Si la relación es evidente, sobra.</li>
+</ol>
+<p>Después se mira dónde faltan. El lugar típico es el paso entre dos oraciones en que la segunda limita o contradice a la primera sin avisar.</p>
+<h3 id="tercera-operación-comprobar-la-constancia">Tercera operación: comprobar la constancia</h3>
+<p>Se revisan, en este orden, los tiempos de los verbos que introducen lo que dicen otros autores, la persona con que se refiere quien escribe y los nombres de los conceptos centrales.</p>
+<h3 id="un-ejemplo-completo">Un ejemplo completo</h3>
+<p>Párrafo original:</p>
+<p><em>Bourdieu planteó que el campo artístico es un espacio de luchas. En ese sentido, Becker habla de mundos del arte. Él sostiene que el arte es una actividad colectiva, por lo tanto difiere del anterior. Esto es importante. Asimismo, en el ámbito limeño dichos enfoques han sido poco utilizados, es decir, se analizará el caso de las galerías. Por otro lado, consideramos que la esfera artística local presentaba características propias.</em></p>
+<p>Diagnóstico.</p>
+<ul>
+<li><strong>Referencia:</strong> <em>Él</em> tiene dos candidatos (Bourdieu y Becker); <em>del anterior</em> es ambiguo y burocrático; <em>Esto es importante</em> no dice qué es <em>esto</em> ni por qué importa; <em>dichos enfoques</em> es innecesariamente formal.</li>
+<li><strong>Conectores:</strong> <em>En ese sentido</em> no remite a ningún sentido, y la relación entre Bourdieu y Becker es de contraste. <em>Por lo tanto</em> presenta como deducción una simple comparación. <em>Asimismo</em> anuncia una suma, y lo que sigue es un cambio de plano. <em>Es decir</em> une dos cosas que no son equivalentes: lo que sigue es una consecuencia. <em>Por otro lado</em> no tiene un <em>por un lado</em>.</li>
+<li><strong>Constancia:</strong> <em>planteó</em>, <em>habla</em>, <em>sostiene</em> y <em>presentaba</em> mezclan tiempos; <em>se analizará</em> y <em>consideramos</em> mezclan personas; <em>campo</em>, <em>ámbito</em> y <em>esfera</em> varían un término que en este contexto es técnico.</li>
+</ul>
+<p>Versión corregida:</p>
+<p><em>Bourdieu describe el campo artístico como un espacio de luchas por la legitimidad. Becker, en cambio, entiende el arte como una actividad colectiva, sostenida por la cooperación entre quienes integran un «mundo del arte». La diferencia no es menor: donde el primero ve competencia, el segundo ve coordinación. Ninguno de los dos enfoques se ha aplicado de manera sistemática al caso limeño. Por eso analizamos aquí las galerías de la ciudad, con la hipótesis de que el campo artístico local presenta rasgos que ambos modelos dejan sin explicar.</em></p>
+<p>Qué cambió: los verbos de decir están en presente; <em>en cambio</em> marca el contraste real entre dos autores; <em>La diferencia</em> encapsula y sustituye a <em>esto es importante</em> diciendo por qué importa; <em>el primero</em> y <em>el segundo</em> resuelven la referencia; <em>Por eso</em> expresa la consecuencia que <em>es decir</em> ocultaba; la persona es siempre <em>nosotros</em>; y <em>campo</em> se mantiene.</p>
+</section><section><h2 id="10-ejercicios">10. Ejercicios</h2>
+<p>Cinco series; el solucionario está al final. En las series D y E hay más de una solución aceptable.</p>
+<h3 id="a-resolver-referencias">A. Resolver referencias</h3>
+<p>Señala el problema de referencia de cada oración y propón una solución.</p>
+<ol>
+<li>El curador le explicó al artista que su propuesta había sido rechazada.</li>
+<li>En la galería nos atendieron bien, pero ellos no quisieron mostrar los registros.</li>
+<li>Las ferias atraen a compradores extranjeros, las galerías abren sucursales y aparecen asesores de arte. Esto ha cambiado el circuito.</li>
+<li>Analizamos el catálogo y las ilustraciones del mismo.</li>
+<li>Becker y Bourdieu estudian el arte; este desde la cooperación y aquel desde la competencia.</li>
+</ol>
+<h3 id="b-elegir-el-conector">B. Elegir el conector</h3>
+<p>Elige el conector adecuado entre las opciones y justifica.</p>
+<ol>
+<li>El archivo está incompleto. ___, permite reconstruir la secuencia. (<em>por el contrario</em> / <em>sin embargo</em> / <em>en cambio</em>)</li>
+<li>Las galerías venden durante todo el año. Las ferias, ___, concentran sus ventas en una semana. (<em>sin embargo</em> / <em>en cambio</em> / <em>además</em>)</li>
+<li>La muestra no fue un fracaso. ___, tuvo más visitantes que ninguna otra. (<em>por el contrario</em> / <em>no obstante</em> / <em>asimismo</em>)</li>
+<li>Las ventas crecieron. ___, se triplicaron en cinco años. (<em>en realidad</em> / <em>de hecho</em> / <em>sin embargo</em>)</li>
+<li>Se creía que el circuito era abierto. ___, lo controlaban tres galerías. (<em>de hecho</em> / <em>en realidad</em> / <em>en efecto</em>)</li>
+<li>Los registros de la galería se perdieron; ___, las cifras de ventas no pueden verificarse. (<em>es decir</em> / <em>por lo tanto</em> / <em>asimismo</em>)</li>
+</ol>
+<h3 id="c-detectar-conectores-falsos">C. Detectar conectores falsos</h3>
+<p>En cada caso el conector promete una relación que no existe. Di cuál promete y cuál sería la correcta.</p>
+<ol>
+<li>La galería cerró en 2020, es decir, sus artistas buscaron otros espacios.</li>
+<li>Las entrevistas se realizaron en Lima. Por lo tanto, duraron una hora cada una.</li>
+<li>El coleccionismo creció. Por otro lado, las ferias se multiplicaron.</li>
+<li>El modelo funciona en ciudades grandes. Asimismo, no explica los circuitos pequeños.</li>
+</ol>
+<h3 id="d-encapsular">D. Encapsular</h3>
+<p>Sustituye <em>esto</em> por un grupo nominal que resuma lo anterior. Propón, cuando sea posible, una versión neutra y otra valorativa.</p>
+<ol>
+<li>El museo dejó de adquirir obra local en 2010. Esto afectó a toda una generación.</li>
+<li>García afirma que en Lima no hay mercado, sino un grupo de amigos que se compran entre sí. Esto ha sido muy discutido.</li>
+<li>Los artistas aceptan contratos sin leerlos. Esto los deja sin defensa cuando hay un conflicto.</li>
+</ol>
+<h3 id="e-diagnosticar-y-reescribir">E. Diagnosticar y reescribir</h3>
+<p>Aplica las tres operaciones de la sección 9 a este párrafo y reescríbelo.</p>
+<p><em>Poole propuso la noción de economía visual. En ese sentido, Larkin estudia las infraestructuras. Él afirmaba que estas son también formas estéticas. Asimismo, cabe señalar que ambos conceptos casi no se han relacionado, es decir, en este trabajo se intentará hacerlo. Esto es relevante. Por otro lado, pensamos que la circulación de imágenes dependía de soportes materiales.</em></p>
+<details class="solucionario" id="solucionario"><summary>Ver el solucionario</summary>
+<p><strong>Serie A</strong></p>
+<ol>
+<li><em>su</em> es ambiguo: puede ser la propuesta del curador o la del artista. Solución: <em>que la propuesta del artista había sido rechazada</em>, o <em>El curador le explicó al artista que habían rechazado su propuesta de montaje</em>, según el caso.</li>
+<li><em>ellos</em> no tiene antecedente: <em>la galería</em> es singular. Solución: <em>pero los encargados no quisieron</em>.</li>
+<li><em>Esto</em> puede remitir a cualquiera de los tres hechos o a su suma. Solución: <em>Esta internacionalización ha cambiado el circuito.</em></li>
+<li>Falso pronombre. Solución: <em>el catálogo y sus ilustraciones</em>.</li>
+<li>Es correcto, pero obliga a retroceder (<em>este</em> = Bourdieu, <em>aquel</em> = Becker). Más claro: <em>Becker desde la cooperación y Bourdieu desde la competencia</em>.</li>
+</ol>
+<p><strong>Serie B</strong></p>
+<ol>
+<li><em>sin embargo</em>: se cancela una expectativa (que un archivo incompleto no sirva). No hay dos afirmaciones contrarias ni dos elementos contrastados.</li>
+<li><em>en cambio</em>: se contrastan dos elementos distintos (galerías y ferias) respecto de un mismo aspecto.</li>
+<li><em>por el contrario</em>: tras una negación, se afirma lo opuesto de lo negado.</li>
+<li><em>de hecho</em>: lo que sigue refuerza lo anterior en la misma dirección.</li>
+<li><em>en realidad</em>: lo que sigue corrige una creencia.</li>
+<li><em>por lo tanto</em>: lo segundo se deduce de lo primero. <em>Es decir</em> exigiría que fueran equivalentes.</li>
+</ol>
+<p><strong>Serie C</strong></p>
+<ol>
+<li><em>es decir</em> promete equivalencia; la relación es de consecuencia: <em>por eso sus artistas buscaron otros espacios</em>.</li>
+<li><em>por lo tanto</em> promete consecuencia; no hay relación lógica entre el lugar y la duración. Son dos datos: <em>Las entrevistas se realizaron en Lima y duraron una hora cada una.</em></li>
+<li><em>por otro lado</em> promete un segundo aspecto, sin <em>por un lado</em>, y oculta una relación que probablemente es causal o de simultaneidad: <em>El coleccionismo creció al mismo tiempo que se multiplicaban las ferias</em>, o <em>porque se multiplicaron las ferias</em>, según lo que se pueda sostener.</li>
+<li><em>asimismo</em> promete una suma en la misma dirección; la relación es de limitación: <em>Ahora bien, no explica los circuitos pequeños.</em></li>
+</ol>
+<p><strong>Serie D</strong></p>
+<ol>
+<li>Neutra: <em>Esta decisión</em>. Valorativa: <em>Este abandono</em>, <em>Esta retirada</em>.</li>
+<li>Neutra: <em>Esta tesis</em>, <em>Esta afirmación</em>. Valorativa: <em>Esta provocación</em>, <em>Esta caricatura</em>.</li>
+<li>Neutra: <em>Esta práctica</em>. Valorativa: <em>Este descuido</em>, <em>Esta confianza</em>.</li>
+</ol>
+<p><strong>Serie E</strong></p>
+<p>Diagnóstico: <em>En ese sentido</em> no remite a nada; <em>Él</em> es ambiguo; <em>propuso</em>, <em>estudia</em>, <em>afirmaba</em> y <em>dependía</em> mezclan tiempos; <em>Asimismo</em> y <em>cabe señalar que</em> son relleno; <em>es decir</em> oculta una consecuencia; <em>Esto es relevante</em> no dice qué ni por qué; <em>por otro lado</em> no tiene correlato; <em>se intentará</em> y <em>pensamos</em> mezclan personas.</p>
+<p>Una reescritura posible:</p>
+<p><em>Poole propone la noción de economía visual para describir cómo circulan las imágenes. Larkin, por su parte, estudia las infraestructuras y sostiene que son también formas estéticas. Los dos conceptos casi no se han puesto en relación, pese a que comparten un supuesto: que lo visual depende de soportes materiales. Este trabajo parte de esa coincidencia y propone leer la circulación de imágenes como un problema de infraestructura.</em></p>
+<p>Decisiones: presente para lo que dicen los autores; <em>por su parte</em> introduce a un segundo autor sin fingir oposición; <em>pese a que</em> explicita por qué la falta de relación es llamativa, que era lo que <em>esto es relevante</em> no decía; <em>esa coincidencia</em> encapsula; la persona es el propio texto (<em>Este trabajo</em>).</p>
+</details>
+</section><section><h2 id="obras-de-referencia">Obras de referencia</h2>
+<p>La clasificación de los marcadores y los cinco mecanismos de cohesión se comprobaron en línea para esta unidad. Los matices de cada conector (sección 6) siguen la descripción de Portolés y de Montolío tal como la conozco, sin cotejo directo con los textos; ante una duda concreta, conviene consultar el <em>Diccionario de partículas discursivas del español</em>, disponible en línea.</p>
+<ul>
+<li>M. A. K. Halliday y Ruqaiya Hasan, <em>Cohesion in English</em>, Longman, 1976. El modelo de los cinco mecanismos de cohesión (<a href="https://js.vnu.edu.vn/FS/article/view/4406/4068">reseña</a>).</li>
+<li>María Antonia Martín Zorraquino y José Portolés, «Los marcadores del discurso», en Ignacio Bosque y Violeta Demonte (dirs.), <em>Gramática descriptiva de la lengua española</em>, Espasa, 1999, vol. 3. La clasificación de la sección 5 (<a href="https://www.ub.edu/diccionarilinguistica/node/144">entrada del Diccionario de lingüística de la UB</a>).</li>
+<li>José Portolés, <em>Marcadores del discurso</em>, Ariel, 1998.</li>
+<li>Estrella Montolío, <em>Conectores de la lengua escrita</em>, Ariel, 2001. El más útil para escribir: describe conector por conector qué instrucción da.</li>
+<li>Estrella Montolío (dir.), <em>Manual de escritura académica y profesional</em>, Ariel, 2014, 2 vols.</li>
+</ul></section></article>
+    <footer class="pie-unidad"><a class="ant" href="unidad-03.html">← Unidad 3</a><a href="index.html">Programa</a><span class="pronto">La unidad siguiente está en preparación</span></footer>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
